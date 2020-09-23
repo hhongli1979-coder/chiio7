@@ -49,7 +49,7 @@ summary: ssd_ghostnet is used to detect 80 classes of coco2017
 
 ## Introduction
 
-This MindSpore Hub model uses the implementation of ssd_ghostnet from the MindSpore model zoo on Gitee at model_zoo/official/cv/ssd_ghostnet.
+This MindSpore Hub model uses the implementation of ssd_ghostnet from the MindSpore model zoo on Gitee at model_zoo/research/cv/ssd_ghostnet.
 
 This model has been trained on mscoco2017 using the code published on Gitee.
 
