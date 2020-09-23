@@ -6,7 +6,7 @@ model-name: GhostNet-600
 
 backbone-name: GhostNet-600
 
-module-type: CV-classification
+module-type: cv-classification
 
 fine-tunable: True
 
@@ -44,7 +44,7 @@ asset:
 
 license: Apache2.0
 
-summary: AlexNet used to classify 37 classes of Oxford-IIIT Pet
+summary: GhostNet-600 used to classify 37 classes of Oxford-IIIT Pet
 
 ---
 
