@@ -16,8 +16,6 @@ model-version: 1.0
 
 mAP: 0.241
 
-
-
 author: Noah CVLab
 
 update-time: 2020-09-08
@@ -33,12 +31,6 @@ train-backend: ascend
 infer-backend: ascend
 
 mindspore-version: 0.7
-
-asset:
-  -
-    file-format: ckpt
-    asset-link: https://download.mindspore.cn/model_zoo/research/cv/ssd_ghostnet/ssd-500_458.ckpt
-    asset-sha256: 8b7790e5c034db9d3640fc0e03f95ab822cd5051e84308cbfef616028b488f3a
 
 license: Apache2.0
 
@@ -66,7 +58,7 @@ context.set_context(mode=context.GRAPH_MODE,
                     device_id=0)
 
 model = "noah-cvlab/ascend/1.0/ghostnet_ssd_v1.0_coco2017"
-network = mshub.load(model)
+network = mshub.load(model, pretrained=False)
 network.set_train(False)
 
 ```
