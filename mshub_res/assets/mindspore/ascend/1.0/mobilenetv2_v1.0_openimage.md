@@ -92,7 +92,7 @@ network.set_train(False)
      ```cpp
      // Buffer is the model data passed in by the Java layer
      jlong bufferLen = env->GetDirectBufferCapacity(buffer);
-     char *modelBuffer = CreateLocalModelBuffer(env, buffer);  
+     char *modelBuffer = CreateLocalModelBuffer(env, buffer);
      ```
 
    - Create a session.
