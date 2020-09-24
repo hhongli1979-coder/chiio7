@@ -39,12 +39,10 @@ asset:
     file-format: ckpt
     asset-link: https://download.mindspore.cn/model_zoo/official/lite/mobilenetv2_openimage_lite/mobilenetv2_ascend.ckpt
     asset-sha256: 0ce485e2ed61602d8bf15332db9801f114e820c142744b18f02491879421ecb3
-
   -
     file-format: mindir
     asset-link: https://download.mindspore.cn/model_zoo/official/lite/mobilenetv2_openimage_lite/mobilenetv2.mindir
     asset-sha256: aba47ddc769ffac130bcea855e9b3553e15e4ed83c716314fa15f546ebac9d45
-
   -
     file-format: mslite
     asset-link: https://download.mindspore.cn/model_zoo/official/lite/mobilenetv2_openimage_lite/mobilenetv2.ms
@@ -61,7 +59,6 @@ summary: mobilenetv2 used to classify 600 classes of openimage
 This MindSpore Hub model uses the implementation of MobileNetV2 from the MindSpore model zoo on Gitee at model_zoo/official/cv/mobilenetv2.
 
 This model has been trained on openimage, and we use 600 class from [class table](https://storage.googleapis.com/openimages/v5/class-descriptions-boxable.csv).
-
 
 All parameters in the module are trainable.
 
@@ -95,7 +92,7 @@ network.set_train(False)
      ```cpp
      // Buffer is the model data passed in by the Java layer
      jlong bufferLen = env->GetDirectBufferCapacity(buffer);
-     char *modelBuffer = CreateLocalModelBuffer(env, buffer);
+     char *modelBuffer = CreateLocalModelBuffer(env, buffer);  
      ```
 
    - Create a session.
@@ -120,14 +117,14 @@ network.set_train(False)
      ```cpp
      void MSNetWork::CreateSessionMS(char* modelBuffer, size_t bufferLen, std::string name, mindspore::lite::Context* ctx)
      {
-         CreateSession(modelBuffer, bufferLen, ctx);
+         CreateSession(modelBuffer, bufferLen, ctx);  
          session = mindspore::session::LiteSession::CreateSession(ctx);
          auto model = mindspore::lite::Model::Import(modelBuffer, bufferLen);
          int ret = session->CompileGraph(model);
      }
      ```
 
-2. Convert the input image into the Tensor format of the MindSpore model.
+2. Convert the input image into the Tensor format of the MindSpore model. 
 
    Convert the image data to be detected into the Tensor format of the MindSpore model.
 
