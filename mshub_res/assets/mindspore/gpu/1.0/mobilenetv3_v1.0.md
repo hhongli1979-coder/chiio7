@@ -41,7 +41,7 @@ summary: mobilenetv3 for image classification
 
 This MindSpore Hub model uses the implementation of MobileNetV3 from the MindSpore model zoo on Gitee at model_zoo/official/cv/mobilenetv3.
 
-More details please refer to the [MindSpore model zoo on Gitee](https://gitee.com/mindspore/mindspore/blob/master/model_zoo/official/cv/mobilenetv3/README.md).
+More details please refer to the [MindSpore model zoo on Gitee](https://gitee.com/mindspore/mindspore/blob/master/model_zoo/official/cv/mobilenetv3/Readme.md).
 
 
 ## Citation
