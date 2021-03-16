@@ -40,7 +40,7 @@ asset:
 
 - file-format: ckpt
 
-  asset-link: <https://download.mindspore.cn/model_zoo/research/cv/IPT/IPT_derain>
+  asset-link: <https://download.mindspore.cn/model_zoo/research/cv/IPT/IPT_derain.ckpt>
 
   asset-sha256: 4d4876ca02c4c4564d1484685601a947e9dd47379b9e4719b3e8f31e09b28685
 
