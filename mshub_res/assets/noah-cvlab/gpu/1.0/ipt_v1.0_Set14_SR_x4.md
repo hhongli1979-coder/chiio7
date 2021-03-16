@@ -14,9 +14,9 @@ input-shape: [48, 48, 3]
 
 model-version: 1.0
 
-train-dataset: Urban100
+train-dataset: Set14
 
-accuracy: 27.24dB (PSNR)
+accuracy: 29.01
 
 author: Noah CVLab
 
@@ -46,7 +46,7 @@ asset:
 
 license: Apache2.0
 
-summary: IPT used to do x4 super-resolution of Urban100 dataset
+summary: IPT used to do x4 super-resolution of Set14 dataset of PSNR 29.01dB
 
 ---
 
