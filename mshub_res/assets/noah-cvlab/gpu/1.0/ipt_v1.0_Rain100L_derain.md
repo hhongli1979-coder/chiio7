@@ -16,7 +16,7 @@ model-version: 1.0
 
 train-dataset: Rain100L
 
-accuracy: 41.98dB(PSNR)
+accuracy: 41.98
 
 author: Noah CVLab
 
@@ -46,7 +46,7 @@ asset:
 
 license: Apache2.0
 
-summary: IPT used to do derain of Rain100L dataset
+summary: IPT used to do derain of Rain100L dataset of PSNR 41.98dB
 
 ---
 
