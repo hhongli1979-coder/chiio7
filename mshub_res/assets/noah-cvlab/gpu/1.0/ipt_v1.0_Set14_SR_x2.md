@@ -47,7 +47,7 @@ asset:
 license: Apache2.0
 
 summary: IPT used to do x2 super-resolution of Set14 dataset of PSNR 34.54dB
- 
+
 ---
 
 ## Usage
