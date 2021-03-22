@@ -63,7 +63,7 @@ context.set_context(mode=context.GRAPH_MODE,
                     device_target="ASCEND",
                     device_id=0)
 
-model = "noah-cvlab/ascend/1.1/IPT_derain"
+model = "noah-cvlab/ascend/1.1/ipt_v1.0_Rain100L_derain"
 network = mshub.load(model, args)
 
 network.set_train(False)
