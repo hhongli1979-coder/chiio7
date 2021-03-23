@@ -1,8 +1,8 @@
-# IPT
+# IPT-super-resolution-x2
 
 ---
 
-model-name: IPT
+model-name: IPT-super-resolution-x2
 
 backbone-name: IPT
 
@@ -63,7 +63,7 @@ context.set_context(mode=context.PYNATIVE_MODE,
                     device_target="GPU",
                     device_id=0)
 
-model = "noah-cvlab/gpu/1.0/IPT_sr2"
+model = "noah-cvlab/gpu/1.1/ipt_v1.0_Set14_SR_x2"
 network = mshub.load(model, args)
 
 network.set_train(False)

@@ -1,8 +1,8 @@
-# IPT
+# IPT-deraining
 
 ---
 
-model-name: IPT
+model-name: IPT-deraining
 
 backbone-name: IPT
 
@@ -63,7 +63,7 @@ context.set_context(mode=context.PYNATIVE_MODE,
                     device_target="GPU",
                     device_id=0)
 
-model = "noah-cvlab/gpu/1.0/IPT_derain"
+model = "noah-cvlab/gpu/1.1/ ipt_v1.0_Rain100L_derain"
 network = mshub.load(model, args)
 
 network.set_train(False)
