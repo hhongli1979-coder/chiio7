@@ -1,10 +1,10 @@
-# resnet20
+# manidp-res20
 
 ---
 
-model-name: resnet20
+model-name: manidp-res20
 
-backbone-name: resnet20
+backbone-name: manidp-res20
 
 module-type: cv-classification
 
@@ -46,7 +46,7 @@ asset:
 
 license: Apache2.0
 
-summary: ResNet20 derived by ManiDP method can achieve comparable performance with 54.2% FLOPs drop, and is used to classify 10 classes of CIFAR-10
+summary: manidp-res20 derived by ManiDP method can achieve comparable performance with 54.2% FLOPs drop, and is used to classify 10 classes of CIFAR-10
 
 ---
 
@@ -67,7 +67,7 @@ context.set_context(mode=context.PYNATIVE_MODE,
                     device_target="GPU",
                     device_id=0)
 
-model = "noah-cvlab/gpu/1.1/manidpresnet20_v1.0_cifar10"
+model = "noah-cvlab/gpu/1.1/manidp_v1.0_cifar10"
 network = mshub.load(model, args)
 
 network.set_train(False)
