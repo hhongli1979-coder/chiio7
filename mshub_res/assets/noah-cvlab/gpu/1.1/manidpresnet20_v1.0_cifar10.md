@@ -40,7 +40,7 @@ asset:
 
 - file-format: ckpt
 
-  asset-link: <https://download.mindspore.cn/model_zoo/research/cv/ManiDP/resnet20.ckpt>
+  asset-link: <https://download.mindspore.cn/model_zoo/research/cv/manidp/resnet20.ckpt>
 
   asset-sha256: 3ba6e1e064231e5afd7bb776c52442a9bacb4e48195c9c93d1f7e4c3ddc279eb
 
