@@ -46,7 +46,7 @@ asset:
 
 license: Apache2.0
 
-summary: ResNet20 derived by ManiDP method can achieve comparable performance with 54.2% accuracy drop, and is used to classify 10 classes of CIFAR-10
+summary: ResNet20 derived by ManiDP method can achieve comparable performance with 54.2% FLOPs drop, and is used to classify 10 classes of CIFAR-10
 
 ---
 
