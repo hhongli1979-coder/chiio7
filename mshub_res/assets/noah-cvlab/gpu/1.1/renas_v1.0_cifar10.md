@@ -1,10 +1,10 @@
-# nasbenchnet
+# renas-nasmodel
 
 ---
 
-model-name: nasbenchnet
+model-name: renas-nasmodel
 
-backbone-name: nasbenchnet
+backbone-name: renas-nasmodel
 
 module-type: cv-classification
 
@@ -46,7 +46,7 @@ asset:
 
 license: Apache2.0
 
-summary: nasbenchnet derived by neural architecture search, and is used to classify 10 classes of CIFAR-10
+summary: renas-nasmodel derived by neural architecture search, and is used to classify 10 classes of CIFAR-10
 
 ---
 
@@ -67,7 +67,7 @@ context.set_context(mode=context.PYNATIVE_MODE,
                     device_target="GPU",
                     device_id=0)
 
-model = "noah-cvlab/gpu/1.1/nasbenchnet_v1.0_cifar10"
+model = "noah-cvlab/gpu/1.1/renas_v1.0_cifar10"
 network = mshub.load(model, args)
 
 network.set_train(False)
