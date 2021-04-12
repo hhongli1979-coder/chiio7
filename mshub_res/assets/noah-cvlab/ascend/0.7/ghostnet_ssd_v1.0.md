@@ -40,7 +40,7 @@ summary: ssd_ghostnet is ssd model with ghostnet backbone
 
 ## Introduction
 
-This MindSpore Hub model uses the implementation of ssd_ghostnet from the MindSpore model zoo on Gitee at model_zoo/official/cv/ssd_ghostnet.
+This MindSpore Hub model uses the implementation of ssd_ghostnet from the MindSpore model zoo on Gitee at model_zoo/research/cv/ssd_ghostnet.
 
 All Parameters in the module are trainable.
 
