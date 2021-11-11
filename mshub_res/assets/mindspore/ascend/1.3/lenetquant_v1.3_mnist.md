@@ -51,7 +51,7 @@ summary: lenet_quant is used for cv
 
 This MindSpore Hub model uses the implementation of lenet_quant from the MindSpore model zoo on Gitee at model_zoo/official/cv/lenet_quant.
 
-lenet_quant is a cv network. More details please refer to the MindSpore model zoo on Gitee at [model_zoo/official/cv/lenet_quant](lenet_quant check readme link failed, now readmelink is https://gitee.com/mindspore/mindspore/blob/r1.3/model_zoo/official/cv/lenet_quant/Readme.md and https://gitee.com/mindspore/mindspore/blob/r1.3/model_zoo/official/cv/lenet_quant/Readme_CN.md).
+lenet_quant is a cv network. More details please refer to the MindSpore model zoo on Gitee at [model_zoo/official/cv/lenet_quant](https://gitee.com/mindspore/mindspore/blob/r1.3/model_zoo/official/cv/lenet_quant/Readme.md ).
 
 All parameters in the module are trainable.
 
