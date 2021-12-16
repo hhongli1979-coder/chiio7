@@ -18,8 +18,6 @@ train-dataset: CIFAR-10 Dataset
 
 accuracy: 0.866
 
-
-
 author: Noah's Ark Lab
 
 update-time: 2021-12-16
@@ -37,22 +35,18 @@ infer-backend: gpu
 mindspore-version: 1.3
 
 asset:
-  -
-    file-format: ckpt
-    asset-link: https://download.mindspore.cn/model_zoo/research/cv/FDA_BNN/fdabnn.ckpt
-    asset-sha256: 8c6c14514ebd75e7992400b2839b1135438736941408889698120a3e0be56101
-
+- file-format: ckpt
+  asset-link: https://download.mindspore.cn/model_zoo/research/cv/FDA_BNN/fdabnn.ckpt
+  asset-sha256: 8c6c14514ebd75e7992400b2839b1135438736941408889698120a3e0be56101
 
 license: Apache2.0
 summary: 1-bit ResNet-20 model trained by FDA-BNN for visual recognition
 
 ---
 
-
 ## Introduction
 
 This MindSpore Hub model uses the implementation of FDA-BNN from the MindSpore model zoo on Gitee at models/tree/master/research/cv/FDA-BNN.
-
 
 ## Usage
 
