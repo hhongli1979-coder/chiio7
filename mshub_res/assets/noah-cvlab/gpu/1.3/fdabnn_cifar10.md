@@ -35,8 +35,11 @@ infer-backend: gpu
 mindspore-version: 1.3
 
 asset:
+
 - file-format: ckpt
+
   asset-link: https://download.mindspore.cn/model_zoo/research/cv/FDA_BNN/fdabnn.ckpt
+  
   asset-sha256: 8c6c14514ebd75e7992400b2839b1135438736941408889698120a3e0be56101
 
 license: Apache2.0
