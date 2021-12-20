@@ -10,7 +10,7 @@
 
 可微调: True
 
-input-shape: [, 2048]
+input-shape: [90, 2048]
 
 模型版本: 1.0
 
