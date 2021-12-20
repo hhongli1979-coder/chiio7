@@ -6,7 +6,7 @@ model-name: FDA-BNN
 
 backbone-name: FDA-BNN
 
-module-type: CV-classification
+module-type: cv-classification
 
 fine-tunable: True
 
@@ -16,7 +16,7 @@ model-version: 1.0
 
 train-dataset: cifar10
 
-accuracy: 0.866
+accuracy: 86.6
 
 author: Noah's Ark Lab
 
@@ -55,27 +55,16 @@ This MindSpore Hub model uses the implementation of FDA-BNN from the MindSpore m
 
 ```python
 import mindspore_hub as mshub
-import mindspore
-from mindspore import context, Tensor, nn
-from mindspore.train.model import Model
-from mindspore.common import dtype as mstype
-from mindspore.dataset.transforms import py_transforms
-from PIL import Image
-import cv2
+from mindspore import context
+from src.args import args
 
-context.set_context(mode=context.GRAPH_MODE,
+context.set_context(mode=context.PYNATIVE_MODE,
                     device_target="GPU",
                     device_id=0)
 
 model = "mindspore/gpu/1.3/fdabnn_cifar10"
-image_shape = mshub.get_desired_input_shape(model)
-
-image = Image.open('cifar10/a.jpg')
-transforms = py_transforms.ComposeOp([py_transforms.ToTensor()])
-
-network = mshub.load(model)
+network = mshub.load(model, args)
 network.set_train(False)
-out = network(transforms(image))
 ```
 
 ## Citation
