@@ -10,7 +10,7 @@ module-type: Cross-Modal Understanding and Generation
 
 fine-tunable: True
 
-input-shape: [, 2048]
+input-shape: [90, 2048]
 
 model-version: 1.0
 
