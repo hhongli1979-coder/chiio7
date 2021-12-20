@@ -14,7 +14,7 @@ input-shape: [32, 32, 3]
 
 model-version: 1.0
 
-train-dataset: CIFAR-10 Dataset
+train-dataset: cifar10
 
 accuracy: 0.866
 
@@ -70,7 +70,7 @@ context.set_context(mode=context.GRAPH_MODE,
 model = "mindspore/gpu/1.3/fdabnn_cifar10"
 image_shape = mshub.get_desired_input_shape(model)
 
-image = Image.open('Cifar10/a.jpg')
+image = Image.open('cifar10/a.jpg')
 transforms = py_transforms.ComposeOp([py_transforms.ToTensor()])
 
 network = mshub.load(model)
