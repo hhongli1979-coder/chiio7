@@ -14,11 +14,7 @@ input-shape: [, 2048]
 
 model-version: 1.0
 
-pretrain-dataset:
-CC3M provides about 3 million image-text pairs. We translate English captions into Chinese.
-
-COCO Captions provides about 415K image-text pairs. We translate English captions into Chinese.
-
+pretrain-dataset: CC3M provides about 3 million image-text pairs. We translate English captions into Chinese. COCO Captions provides about 415K image-text pairs. We translate English captions into Chinese.
 AIC provides about 1 million Chinese image-text pairs.
 
 retrieval-dataset: COCO Captions
