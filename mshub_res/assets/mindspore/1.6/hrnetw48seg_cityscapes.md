@@ -14,11 +14,11 @@ model-version: 1.6
 
 train-dataset: cityscapes
 
-evaluation: miou77.57
+evaluation: miou79.21
 
 author: MindSpore team
 
-update-time: 2022-04-18
+update-time: 2022-04-24
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.6/research/cv/HRNetW48_seg>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.6/hrnetw48seg_ascend_v160_cityscapes_research_cv_miou77.57.ckpt>
-    asset-sha256: c16133915c9fed15ac01952fc739fa261531fea56be2b6916d61575dc35636fc
+    asset-link: <https://download.mindspore.cn/models/r1.6/hrnetw48seg_ascend_v160_cityscapes_research_cv_miou79.21.ckpt>
+    asset-sha256: e36e05b484f8be0e4477261703853750205c38f7eb7cb1c034c990d360531e22
 
 license: Apache2.0
 
