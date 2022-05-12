@@ -14,11 +14,11 @@ model-version: 1.6
 
 train-dataset: imagenet2012
 
-evaluation: top1acc73.83 | top5acc91.61
+evaluation: top1acc73.61 | top5acc91.74
 
 author: MindSpore team
 
-update-time: 2022-03-30
+update-time: 2022-05-12
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.6/official/cv/resnet>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.6/resnet34_ascend_v160_imagenet2012_official_cv_top1acc73.83_top5acc91.61.ckpt>
-    asset-sha256: b8303354c68c55560d1f1bb04dce4dfd62dd1f02a417c05bfa6b0a920396522c
+    asset-link: <https://download.mindspore.cn/models/r1.6/resnet34_ascend_v160_imagenet2012_official_cv_top1acc73.61_top5acc91.74.ckpt>
+    asset-sha256: c17234dbfa8d3d41e816ab3caf306fb18728b445e39805e599e6e648e9805090
 
 license: Apache2.0
 
