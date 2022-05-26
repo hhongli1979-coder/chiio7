@@ -14,11 +14,11 @@ model-version: 1.6
 
 train-dataset: imagenet2012
 
-evaluation: top1acc79
+evaluation: top1acc79.66 | top5acc94.82
 
 author: MindSpore team
 
-update-time: 2022-03-30
+update-time: 2022-05-24
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.6/research/cv/efficientnet-b2>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.6/efficientnetb2_ascend_v160_imagenet2012_research_cv_top1acc79.ckpt>
-    asset-sha256: 55799d18a7c55199bc733257d548bbe9ed6341278f9c0af7dc88edc22ee9d386
+    asset-link: <https://download.mindspore.cn/models/r1.6/efficientnetb2_ascend_v160_imagenet2012_research_cv_top1acc79.66_top5acc94.82.ckpt>
+    asset-sha256: 717dd4ed2df8eb2b549649c4d69bbfb66f2876cc5ea11617557527a67ce49a33
 
 license: Apache2.0
 
