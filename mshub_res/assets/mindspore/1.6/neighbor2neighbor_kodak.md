@@ -14,11 +14,11 @@ model-version: 1.6
 
 train-dataset: kodak
 
-evaluation: PSNR32 | SSIM0.883
+evaluation: PSNR32.0 | SSIM0.875
 
 author: MindSpore team
 
-update-time: 2022-04-12
+update-time: 2022-06-06
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.6/research/cv/Neighbor2Neighbor>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.6/neighbor2neighbor_ascend_v160_kodak_research_cv_PSNR32_SSIM0.883.ckpt>
-    asset-sha256: 6cfd9d193826c3a0c4d95fd5633171d438e28d1b4607c388434142ab161ee1cb
+    asset-link: <https://download.mindspore.cn/models/r1.6/neighbor2neighbor_ascend_v160_kodak_research_cv_PSNR32.0_SSIM0.875.ckpt>
+    asset-sha256: d99d97edf7e4d2544294da536e2b38d920aa67fec7697c5671d734c063bf7704
 
 license: Apache2.0
 
