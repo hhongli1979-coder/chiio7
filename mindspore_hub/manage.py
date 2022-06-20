@@ -16,7 +16,6 @@
 
 import os
 
-
 CACHE_DIR = '~/.mscache'
 
 
@@ -25,7 +24,7 @@ def set_hub_dir(dir_path='~/.mscache'):
     Set the path of cache.
 
     Args:
-        dir (str): The path of cahce.
+        dir (str): The path of cache.
     """
     global CACHE_DIR
     CACHE_DIR = dir_path
@@ -39,28 +38,3 @@ def get_hub_dir():
         str, return a string of path.
     """
     return os.path.abspath(os.path.expanduser(CACHE_DIR))
-
-
-def listall(sync=False):
-    """
-    List all model.
-
-    Args:
-        sync (bool): Whether synchronize information from mindspore_hub repo. Default: False.
-
-    Returns:
-        list, a list of model.
-    """
-    raise NotImplementedError()
-
-def search(name):
-    """
-    Search model use given name.
-
-    Args:
-        name (str): Model name.
-
-    Returns:
-        list, a list of model.
-    """
-    raise NotImplementedError()
