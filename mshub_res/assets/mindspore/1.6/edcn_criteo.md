@@ -14,11 +14,11 @@ model-version: 1.6
 
 train-dataset: criteo
 
-evaluation: acc81
+evaluation: acc80.64
 
 author: MindSpore team
 
-update-time: 2022-03-30
+update-time: 2022-07-21
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.6/research/recommend/EDCN>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.6/edcn_ascend_v160_criteo_research_recommend_acc81.ckpt>
-    asset-sha256: 33a5c3334d3781ac8718e4a3aa442d1c9a1a6813d49d1ff40d3a0e415225229b
+    asset-link: <https://download.mindspore.cn/models/r1.6/edcn_ascend_v160_criteo_research_recommend_acc80.64.ckpt>
+    asset-sha256: 80530e74c733c90186d62a34049730ed1f58cfa8048cd83d7e0abe7be19f9dfe
 
 license: Apache2.0
 
