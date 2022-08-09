@@ -6,19 +6,19 @@ model-name: semantic_human_matting
 
 backbone-name: semantic_human_matting
 
-module-type: cv
+module-type: cv-image_matting
 
 fine-tunable: True
 
 model-version: 1.8
 
-train-dataset: MattingHumanDatasets
+train-dataset: Matting Human Datasets
 
-evaluation: avesad5.49
+evaluation: acc6.55
 
 author: MindSpore team
 
-update-time: 2022-07-19
+update-time: 2022-08-08
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.8/official/cv/semantic_human_matting>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.8/semantichumanmatting_ascend_v180_MattingHumanDatasets_official_cv_avesad5.49.ckpt>
-    asset-sha256: 1a11ded55674d2757cf16e6d4001c724ff16824a6a22d973485d352b3df2e8c6
+    asset-link: <https://download.mindspore.cn/models/r1.8/semantichumanmatting_ascend_v180_mattinghumandatasets_official_cv_acc6.55.ckpt>
+    asset-sha256: f7423467525c7b2114782e934117519b52af0923a9ac5cc3a8e31f2c8b8d21f9
 
 license: Apache2.0
 

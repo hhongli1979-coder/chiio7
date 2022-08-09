@@ -6,19 +6,19 @@ model-name: crnn_seq2seq_ocr
 
 backbone-name: crnn_seq2seq_ocr
 
-module-type: cv
+module-type: cv-scene_text_recognition
 
 fine-tunable: True
 
 model-version: 1.8
 
-train-dataset: fsns
+train-dataset: FSNS
 
-evaluation: annotationprecision74 | characterprecision96
+evaluation: annotationprecision84 | characterprecision97
 
 author: MindSpore team
 
-update-time: 2022-07-19
+update-time: 2022-08-08
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.8/official/cv/crnn_seq2seq_ocr>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.8/crnnseq2seqocr_ascend_v180_fsns_official_cv_annotationprecision74_characterprecision96.ckpt>
-    asset-sha256: 2261862bb3757d491428eef42ec30a6898b6fc9b87ca43cf50522dfc55d8bd96
+    asset-link: <https://download.mindspore.cn/models/r1.8/crnnseq2seqocr_ascend_v180_fsns_official_cv_annotationprecision84_characterprecision97.ckpt>
+    asset-sha256: dddac2d2b3636ce2e53e41c6996ba45e666960e5670592dabd4da260e3a7a08c
 
 license: Apache2.0
 
