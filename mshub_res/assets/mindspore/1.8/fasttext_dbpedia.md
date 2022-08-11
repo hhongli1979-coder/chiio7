@@ -6,19 +6,19 @@ model-name: fasttext
 
 backbone-name: fasttext
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 
 model-version: 1.8
 
-train-dataset: dbpedia
+train-dataset: DBPedia Ontology Classification Dataset
 
-evaluation: acc98.62
+evaluation: acc98.6
 
 author: MindSpore team
 
-update-time: 2022-07-19
+update-time: 2022-08-10
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.8/official/nlp/fasttext>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.8/fasttext_ascend_v180_dbpedia_official_nlp_acc98.62.ckpt>
-    asset-sha256: 3798190b1dbb78c4e76baac2b1228bab6c0e5ba5dfdede664fab47abc02d0b1e
+    asset-link: <https://download.mindspore.cn/models/r1.8/fasttext_ascend_v180_dbpedia_official_nlp_acc98.6.ckpt>
+    asset-sha256: 9a7a2495d0d4fb52b37459bca8d4e8e1d4f960a61af30af2af2a63adf3bcec05
 
 license: Apache2.0
 

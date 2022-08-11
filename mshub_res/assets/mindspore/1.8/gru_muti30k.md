@@ -6,19 +6,19 @@ model-name: gru
 
 backbone-name: gru
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 
 model-version: 1.8
 
-train-dataset: muti30k
+train-dataset: Multi30k
 
-evaluation: acc30
+evaluation: bleu30.0
 
 author: MindSpore team
 
-update-time: 2022-07-19
+update-time: 2022-08-10
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.8/official/nlp/gru>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.8/gru_ascend_v180_muti30k_official_nlp_acc30.ckpt>
-    asset-sha256: 4d0e2582626ed286b9753b8e2b79dcd1c54dc87170f3ddae050796edb5ce8eeb
+    asset-link: <https://download.mindspore.cn/models/r1.8/gru_ascend_v180_muti30k_official_nlp_bleu30.0.ckpt>
+    asset-sha256: 3b4442d48f6bac7eb022d7963f7391330ceff4caa75eee4ff2ff948b3e4a17ed
 
 license: Apache2.0
 
