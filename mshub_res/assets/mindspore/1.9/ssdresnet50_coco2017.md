@@ -14,11 +14,11 @@ model-version: 1.9
 
 train-dataset: coco2017
 
-evaluation: mAP32.2
+evaluation: mAP32.0
 
 author: MindSpore team
 
-update-time: 2022-10-11
+update-time: 2022-10-12
 
 repo-link: <https://gitee.com/mindspore/models/tree/r1.9/research/cv/ssd_resnet50>
 
@@ -32,8 +32,8 @@ asset:
 
 -
     file-format: ckpt
-    asset-link: <https://download.mindspore.cn/models/r1.9/ssdresnet50_ascend_v190_coco2017_research_cv_mAP32.2.ckpt>
-    asset-sha256: fa1e8c98113823174646d933ffa5f0edae7f7da0f66ca6eca697d7b6008e9226
+    asset-link: <https://download.mindspore.cn/models/r1.9/ssdresnet50_ascend_V190_coco2017_research_cv_mAP32.0.ckpt>
+    asset-sha256: ac8d64b1a4f07cfbef58023354bd058e9830f8d3c5648f865b13df59a24811e2
 
 license: Apache2.0
 
