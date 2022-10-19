@@ -6,7 +6,7 @@ model-name: bert_thor
 
 backbone-name: bert_thor
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

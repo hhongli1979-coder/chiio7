@@ -6,7 +6,7 @@ model-name: ras
 
 backbone-name: ras
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

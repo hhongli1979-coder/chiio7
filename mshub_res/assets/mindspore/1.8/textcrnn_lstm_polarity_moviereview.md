@@ -6,7 +6,7 @@ model-name: textrcnn
 
 backbone-name: textrcnn
 
-module-type: nlp
+module-type: nlp-text_classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: dcgan
 
 backbone-name: dcgan
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

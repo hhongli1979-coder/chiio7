@@ -6,7 +6,7 @@ model-name: hrnet
 
 backbone-name: hrnet
 
-module-type: cvtmodel
+module-type: cv-classification
 
 fine-tunable: True
 

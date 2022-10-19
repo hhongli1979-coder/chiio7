@@ -6,7 +6,7 @@ model-name: vnet
 
 backbone-name: vnet
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: AlphaPose
 
 backbone-name: AlphaPose
 
-module-type: cv
+module-type: cv-pose_estimation
 
 fine-tunable: True
 

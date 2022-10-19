@@ -6,7 +6,7 @@ model-name: autoaugment
 
 backbone-name: autoaugment
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

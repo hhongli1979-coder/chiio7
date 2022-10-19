@@ -6,7 +6,7 @@ model-name: FasterRCNN_ResNetV1_101
 
 backbone-name: faster_rcnn
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

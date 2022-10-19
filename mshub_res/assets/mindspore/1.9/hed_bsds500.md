@@ -6,7 +6,7 @@ model-name: hed
 
 backbone-name: hed
 
-module-type: cv
+module-type: cv-edge_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: cspdarknet53
 
 backbone-name: cspdarknet53
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

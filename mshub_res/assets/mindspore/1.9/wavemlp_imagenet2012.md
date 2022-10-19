@@ -6,7 +6,7 @@ model-name: wave_mlp
 
 backbone-name: wave_mlp
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

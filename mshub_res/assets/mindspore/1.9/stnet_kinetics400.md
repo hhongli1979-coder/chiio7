@@ -6,7 +6,7 @@ model-name: stnet
 
 backbone-name: stnet
 
-module-type: cv
+module-type: cv-video_classification
 
 fine-tunable: True
 

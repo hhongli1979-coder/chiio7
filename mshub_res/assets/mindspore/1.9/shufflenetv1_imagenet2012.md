@@ -6,7 +6,7 @@ model-name: shufflenetv1
 
 backbone-name: shufflenetv1
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

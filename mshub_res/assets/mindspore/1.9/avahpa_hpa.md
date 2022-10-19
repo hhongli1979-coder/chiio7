@@ -6,7 +6,7 @@ model-name: AVA_hpa
 
 backbone-name: AVA_hpa
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

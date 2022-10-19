@@ -6,7 +6,7 @@ model-name: DDRNet
 
 backbone-name: DDRNet
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

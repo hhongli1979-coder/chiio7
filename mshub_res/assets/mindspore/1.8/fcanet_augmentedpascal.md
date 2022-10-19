@@ -6,7 +6,7 @@ model-name: FCANet
 
 backbone-name: FCANet
 
-module-type: cv
+module-type: cv-image_matting
 
 fine-tunable: True
 

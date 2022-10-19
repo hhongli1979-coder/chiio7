@@ -6,7 +6,7 @@ model-name: arcface
 
 backbone-name: arcface
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

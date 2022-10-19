@@ -6,7 +6,7 @@ model-name: inception_resnet_v2
 
 backbone-name: inception_resnet_v2
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

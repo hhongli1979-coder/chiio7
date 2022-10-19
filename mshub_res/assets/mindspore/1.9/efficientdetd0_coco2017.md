@@ -6,7 +6,7 @@ model-name: EfficientDet_d0
 
 backbone-name: EfficientDet_d0
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

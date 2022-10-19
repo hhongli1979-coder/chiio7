@@ -6,7 +6,7 @@ model-name: ssd_inceptionv2
 
 backbone-name: ssd_inceptionv2
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: dpn
 
 backbone-name: dpn
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

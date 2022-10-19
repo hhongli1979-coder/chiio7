@@ -6,7 +6,7 @@ model-name: tgcn
 
 backbone-name: tgcn
 
-module-type: cv
+module-type: cv-traffic_prediction
 
 fine-tunable: True
 

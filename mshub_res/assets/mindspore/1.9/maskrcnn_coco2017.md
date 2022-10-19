@@ -6,7 +6,7 @@ model-name: maskrcnn
 
 backbone-name: maskrcnn
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

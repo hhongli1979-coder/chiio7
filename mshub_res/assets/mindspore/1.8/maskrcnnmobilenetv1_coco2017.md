@@ -6,7 +6,7 @@ model-name: maskrcnn_mobilenetv1
 
 backbone-name: maskrcnn_mobilenetv1
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

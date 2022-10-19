@@ -6,7 +6,7 @@ model-name: tall
 
 backbone-name: tall
 
-module-type: cv
+module-type: cv-temporal _localization
 
 fine-tunable: True
 

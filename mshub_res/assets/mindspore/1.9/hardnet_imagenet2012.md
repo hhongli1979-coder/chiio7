@@ -6,7 +6,7 @@ model-name: hardnet
 
 backbone-name: hardnet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

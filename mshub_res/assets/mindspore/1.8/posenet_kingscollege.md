@@ -6,7 +6,7 @@ model-name: posenet
 
 backbone-name: posenet
 
-module-type: cv
+module-type: cv-camera_relocalization
 
 fine-tunable: True
 

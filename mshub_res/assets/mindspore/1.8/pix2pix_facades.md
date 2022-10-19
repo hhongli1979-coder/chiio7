@@ -6,7 +6,7 @@ model-name: Pix2Pix
 
 backbone-name: Pix2Pix
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

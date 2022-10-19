@@ -6,7 +6,7 @@ model-name: patchcore
 
 backbone-name: patchcore
 
-module-type: cv
+module-type: cv-defect_detection
 
 fine-tunable: True
 

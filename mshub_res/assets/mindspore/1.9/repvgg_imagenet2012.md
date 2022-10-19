@@ -6,7 +6,7 @@ model-name: repvgg
 
 backbone-name: repvgg
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

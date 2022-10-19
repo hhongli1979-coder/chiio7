@@ -6,7 +6,7 @@ model-name: retinanet
 
 backbone-name: retinanet
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

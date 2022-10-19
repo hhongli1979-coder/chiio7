@@ -6,7 +6,7 @@ model-name: dscnn
 
 backbone-name: dscnn
 
-module-type: audio
+module-type: audio-keyword_spotting
 
 fine-tunable: True
 

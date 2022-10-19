@@ -6,7 +6,7 @@ model-name: tsn
 
 backbone-name: tsn
 
-module-type: cv
+module-type: cv-video_classification
 
 fine-tunable: True
 

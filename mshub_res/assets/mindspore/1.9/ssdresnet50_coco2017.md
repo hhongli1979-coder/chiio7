@@ -6,7 +6,7 @@ model-name: ssd_resnet50
 
 backbone-name: ssd_resnet50
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

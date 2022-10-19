@@ -6,7 +6,7 @@ model-name: yolov3_darknet53
 
 backbone-name: yolov3_darknet53
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

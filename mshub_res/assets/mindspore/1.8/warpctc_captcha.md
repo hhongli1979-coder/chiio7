@@ -6,7 +6,7 @@ model-name: warpctc
 
 backbone-name: warpctc
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

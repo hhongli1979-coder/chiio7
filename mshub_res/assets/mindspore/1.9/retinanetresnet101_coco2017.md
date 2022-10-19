@@ -6,7 +6,7 @@ model-name: retinanet_resnet101
 
 backbone-name: retinanet_resnet101
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

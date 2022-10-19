@@ -6,7 +6,7 @@ model-name: FaceDetection
 
 backbone-name: FaceDetection
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

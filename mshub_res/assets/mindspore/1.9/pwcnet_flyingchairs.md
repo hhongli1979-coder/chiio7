@@ -6,7 +6,7 @@ model-name: pwcnet
 
 backbone-name: pwcnet
 
-module-type: cv
+module-type: cv-optical_flow_estimation
 
 fine-tunable: True
 

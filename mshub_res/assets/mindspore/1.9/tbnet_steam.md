@@ -6,7 +6,7 @@ model-name: tbnet
 
 backbone-name: tbnet
 
-module-type: recommend
+module-type: recommend-recommender_system
 
 fine-tunable: True
 

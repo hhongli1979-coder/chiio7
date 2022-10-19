@@ -6,7 +6,7 @@ model-name: 3D_DenseNet
 
 backbone-name: 3D_DenseNet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

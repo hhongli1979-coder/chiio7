@@ -6,7 +6,7 @@ model-name: DBPN
 
 backbone-name: DBPN
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

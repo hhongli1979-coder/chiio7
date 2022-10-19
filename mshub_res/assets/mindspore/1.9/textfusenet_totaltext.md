@@ -6,7 +6,7 @@ model-name: textfusenet
 
 backbone-name: textfusenet
 
-module-type: cv
+module-type: cv-scene_text_detection
 
 fine-tunable: True
 

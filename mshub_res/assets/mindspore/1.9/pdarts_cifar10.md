@@ -6,7 +6,7 @@ model-name: PDarts
 
 backbone-name: PDarts
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

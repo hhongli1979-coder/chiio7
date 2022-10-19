@@ -6,7 +6,7 @@ model-name: dem
 
 backbone-name: dem
 
-module-type: cv
+module-type: cv-zero_shot_learning
 
 fine-tunable: True
 

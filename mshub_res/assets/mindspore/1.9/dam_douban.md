@@ -6,7 +6,7 @@ model-name: dam
 
 backbone-name: dam
 
-module-type: nlp
+module-type: nlp-dialogue
 
 fine-tunable: True
 

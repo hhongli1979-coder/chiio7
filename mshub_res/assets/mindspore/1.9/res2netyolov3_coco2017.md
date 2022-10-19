@@ -6,7 +6,7 @@ model-name: res2net_yolov3
 
 backbone-name: res2net_yolov3
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

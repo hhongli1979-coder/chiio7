@@ -6,7 +6,7 @@ model-name: osnet
 
 backbone-name: osnet
 
-module-type: cv
+module-type: cv-re_identification
 
 fine-tunable: True
 
