@@ -6,7 +6,7 @@ model-name: nas-fpn
 
 backbone-name: nas-fpn
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

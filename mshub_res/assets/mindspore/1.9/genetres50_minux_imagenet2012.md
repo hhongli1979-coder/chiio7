@@ -6,7 +6,7 @@ model-name: GENet_Res50
 
 backbone-name: GENet_Res50
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: semantic_human_matting
 
 backbone-name: semantic_human_matting
 
-module-type: cv
+module-type: cv-image_matting
 
 fine-tunable: True
 

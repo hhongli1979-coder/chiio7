@@ -6,7 +6,7 @@ model-name: mobilenetV3_small_x1_0
 
 backbone-name: mobilenetV3_small_x1_0
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

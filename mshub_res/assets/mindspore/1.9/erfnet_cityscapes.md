@@ -6,7 +6,7 @@ model-name: erfnet
 
 backbone-name: erfnet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

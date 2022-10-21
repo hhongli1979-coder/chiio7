@@ -6,7 +6,7 @@ model-name: ibnnet
 
 backbone-name: ibnnet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

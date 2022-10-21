@@ -6,7 +6,7 @@ model-name: ecapa_tdnn
 
 backbone-name: ecapa_tdnn
 
-module-type: audio
+module-type: audio-speaker_recognition
 
 fine-tunable: True
 

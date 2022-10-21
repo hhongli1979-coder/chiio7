@@ -6,7 +6,7 @@ model-name: centernet_resnet101
 
 backbone-name: centernet_resnet101
 
-module-type: cv
+module-type: cv-keypoint_detection
 
 fine-tunable: True
 

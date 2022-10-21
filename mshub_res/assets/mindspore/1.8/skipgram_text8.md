@@ -6,7 +6,7 @@ model-name: skipgram
 
 backbone-name: skipgram
 
-module-type: nlp
+module-type: nlp-word_embedding
 
 fine-tunable: True
 

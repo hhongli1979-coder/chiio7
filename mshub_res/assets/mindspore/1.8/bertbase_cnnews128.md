@@ -6,7 +6,7 @@ model-name: bert_base
 
 backbone-name: bert
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: faster_rcnn_dcn
 
 backbone-name: faster_rcnn_dcn
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: stpm
 
 backbone-name: stpm
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: tinybert
 
 backbone-name: tinybert
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

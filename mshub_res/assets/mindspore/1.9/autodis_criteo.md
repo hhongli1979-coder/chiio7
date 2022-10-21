@@ -6,7 +6,7 @@ model-name: autodis
 
 backbone-name: autodis
 
-module-type: recommend
+module-type: recommend-click_through_rate_prediction
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: ecolite
 
 backbone-name: ecolite
 
-module-type: cv
+module-type: cv-video_classification
 
 fine-tunable: True
 

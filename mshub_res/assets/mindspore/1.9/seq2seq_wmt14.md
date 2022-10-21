@@ -6,7 +6,7 @@ model-name: seq2seq
 
 backbone-name: seq2seq
 
-module-type: nlp
+module-type: nlp-machine_translation
 
 fine-tunable: True
 

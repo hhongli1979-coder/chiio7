@@ -6,7 +6,7 @@ model-name: PoseEstNet
 
 backbone-name: PAMTRI
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

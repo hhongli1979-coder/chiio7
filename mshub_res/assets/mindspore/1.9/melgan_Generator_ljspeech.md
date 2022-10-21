@@ -6,7 +6,7 @@ model-name: melgan
 
 backbone-name: melgan
 
-module-type: audio
+module-type: audio-speech_synthesis
 
 fine-tunable: True
 

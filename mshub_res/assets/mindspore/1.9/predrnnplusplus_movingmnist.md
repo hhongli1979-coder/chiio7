@@ -6,7 +6,7 @@ model-name: predrnn++
 
 backbone-name: predrnn++
 
-module-type: cv
+module-type: cv-video_predictive_learning
 
 fine-tunable: True
 

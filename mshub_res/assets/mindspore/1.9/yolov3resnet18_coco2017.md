@@ -6,7 +6,7 @@ model-name: yolov3_resnet18
 
 backbone-name: yolov3_resnet18
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: tprr
 
 backbone-name: tprr
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

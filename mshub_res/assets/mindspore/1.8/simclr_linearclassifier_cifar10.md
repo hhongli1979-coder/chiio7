@@ -6,7 +6,7 @@ model-name: simclr
 
 backbone-name: simclr
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

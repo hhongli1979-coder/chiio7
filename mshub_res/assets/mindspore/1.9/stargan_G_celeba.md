@@ -6,7 +6,7 @@ model-name: StarGAN
 
 backbone-name: StarGAN
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

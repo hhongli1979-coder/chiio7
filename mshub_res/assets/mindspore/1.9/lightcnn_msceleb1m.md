@@ -6,7 +6,7 @@ model-name: LightCNN
 
 backbone-name: LightCNN
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

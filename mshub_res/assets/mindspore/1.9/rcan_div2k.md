@@ -6,7 +6,7 @@ model-name: RCAN
 
 backbone-name: RCAN
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

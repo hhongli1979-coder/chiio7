@@ -6,7 +6,7 @@ model-name: ssd_mobilenetV2_FPNlite
 
 backbone-name: ssd_mobilenetV2_FPNlite
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: ncf
 
 backbone-name: ncf
 
-module-type: recommend
+module-type: recommend-recommender_system
 
 fine-tunable: True
 

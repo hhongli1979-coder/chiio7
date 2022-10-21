@@ -6,7 +6,7 @@ model-name: REDNet30
 
 backbone-name: REDNet30
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

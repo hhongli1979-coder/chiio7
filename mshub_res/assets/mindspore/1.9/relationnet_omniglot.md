@@ -6,7 +6,7 @@ model-name: relationnet
 
 backbone-name: relationnet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: delf
 
 backbone-name: delf
 
-module-type: cv
+module-type: cv-image_retrieval
 
 fine-tunable: True
 

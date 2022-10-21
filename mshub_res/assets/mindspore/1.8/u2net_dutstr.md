@@ -6,7 +6,7 @@ model-name: u2net
 
 backbone-name: u2net
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

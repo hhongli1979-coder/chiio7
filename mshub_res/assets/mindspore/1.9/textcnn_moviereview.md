@@ -6,7 +6,7 @@ model-name: textcnn
 
 backbone-name: textcnn
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

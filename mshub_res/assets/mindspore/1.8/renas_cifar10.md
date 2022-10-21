@@ -6,7 +6,7 @@ model-name: renas
 
 backbone-name: renas
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

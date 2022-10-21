@@ -6,7 +6,7 @@ model-name: lpcnet
 
 backbone-name: lpcnet
 
-module-type: audio
+module-type: audio-speech_synthesis
 
 fine-tunable: True
 

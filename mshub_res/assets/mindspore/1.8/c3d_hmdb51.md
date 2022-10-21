@@ -6,7 +6,7 @@ model-name: c3d
 
 backbone-name: c3d
 
-module-type: cv
+module-type: cv-video_classification
 
 fine-tunable: True
 

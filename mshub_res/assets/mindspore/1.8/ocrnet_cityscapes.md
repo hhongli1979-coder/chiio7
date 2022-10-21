@@ -6,7 +6,7 @@ model-name: OCRNet
 
 backbone-name: OCRNet
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

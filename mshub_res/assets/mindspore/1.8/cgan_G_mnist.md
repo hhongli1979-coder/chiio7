@@ -6,7 +6,7 @@ model-name: CGAN
 
 backbone-name: CGAN
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

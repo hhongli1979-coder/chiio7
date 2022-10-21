@@ -6,7 +6,7 @@ model-name: dlinknet
 
 backbone-name: dlinknet
 
-module-type: cv
+module-type: cv-instance_segmentation
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: EGnet
 
 backbone-name: EGnet
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

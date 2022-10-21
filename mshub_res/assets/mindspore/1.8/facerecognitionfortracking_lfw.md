@@ -6,7 +6,7 @@ model-name: FaceRecognitionForTracking
 
 backbone-name: FaceRecognitionForTracking
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: cnn_direction_model
 
 backbone-name: cnn_direction_model
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

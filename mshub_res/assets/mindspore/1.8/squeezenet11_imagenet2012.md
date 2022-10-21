@@ -6,7 +6,7 @@ model-name: squeezenet1_1
 
 backbone-name: squeezenet1_1
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

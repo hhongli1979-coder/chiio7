@@ -6,7 +6,7 @@ model-name: SPPNet
 
 backbone-name: SPPNet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

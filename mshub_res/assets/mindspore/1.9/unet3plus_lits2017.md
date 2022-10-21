@@ -6,7 +6,7 @@ model-name: UNet3+
 
 backbone-name: UNet3+
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

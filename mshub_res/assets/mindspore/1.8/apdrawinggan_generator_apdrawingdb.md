@@ -6,7 +6,7 @@ model-name: APDrawingGAN
 
 backbone-name: APDrawingGAN
 
-module-type: cv
+module-type: cv-style_transfer
 
 fine-tunable: True
 

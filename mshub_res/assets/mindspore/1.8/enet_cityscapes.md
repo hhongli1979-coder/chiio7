@@ -6,7 +6,7 @@ model-name: E-NET
 
 backbone-name: E-NET
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

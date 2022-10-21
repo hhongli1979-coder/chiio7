@@ -6,7 +6,7 @@ model-name: aecrnet
 
 backbone-name: aecrnet
 
-module-type: cv
+module-type: cv-style_transfer
 
 fine-tunable: True
 

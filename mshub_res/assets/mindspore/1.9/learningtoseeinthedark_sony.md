@@ -6,7 +6,7 @@ model-name: LearningToSeeInTheDark
 
 backbone-name: LearningToSeeInTheDark
 
-module-type: cv
+module-type: cv-image_denoise
 
 fine-tunable: True
 

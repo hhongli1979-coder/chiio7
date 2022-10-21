@@ -6,7 +6,7 @@ model-name: res2net_deeplabv3
 
 backbone-name: res2net_deeplabv3
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

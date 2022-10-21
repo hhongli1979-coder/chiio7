@@ -6,7 +6,7 @@ model-name: ArbitraryStyleTransfer
 
 backbone-name: ArbitraryStyleTransfer
 
-module-type: cv
+module-type: cv-style_transfer
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: res2net101
 
 backbone-name: res2net
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

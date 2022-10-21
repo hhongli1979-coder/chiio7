@@ -6,7 +6,7 @@ model-name: pcb_rpp
 
 backbone-name: pcb_rpp
 
-module-type: cv
+module-type: cv-image_retrieval
 
 fine-tunable: True
 

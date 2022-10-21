@@ -6,7 +6,7 @@ model-name: STGAN
 
 backbone-name: STGAN
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

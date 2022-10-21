@@ -6,7 +6,7 @@ model-name: hypertext
 
 backbone-name: hypertext
 
-module-type: nlp
+module-type: nlp-text_classification
 
 fine-tunable: True
 

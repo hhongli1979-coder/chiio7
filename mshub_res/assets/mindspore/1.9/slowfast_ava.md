@@ -6,7 +6,7 @@ model-name: slowfast
 
 backbone-name: slowfast
 
-module-type: cv
+module-type: cv-video_classification
 
 fine-tunable: True
 

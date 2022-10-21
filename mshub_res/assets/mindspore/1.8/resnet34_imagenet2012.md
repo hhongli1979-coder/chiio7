@@ -6,7 +6,7 @@ model-name: resnet34
 
 backbone-name: resnet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 
