@@ -6,7 +6,7 @@ model-name: srcnn
 
 backbone-name: srcnn
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

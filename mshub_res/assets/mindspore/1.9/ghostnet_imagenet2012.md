@@ -6,7 +6,7 @@ model-name: ghostnet
 
 backbone-name: ghostnet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: openpose
 
 backbone-name: openpose
 
-module-type: cv
+module-type: cv-keypoint_detection
 
 fine-tunable: True
 

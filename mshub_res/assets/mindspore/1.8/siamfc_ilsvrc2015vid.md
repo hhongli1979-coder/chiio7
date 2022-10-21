@@ -6,7 +6,7 @@ model-name: SiamFC
 
 backbone-name: SiamFC
 
-module-type: cv
+module-type: cv-object_tracking
 
 fine-tunable: True
 

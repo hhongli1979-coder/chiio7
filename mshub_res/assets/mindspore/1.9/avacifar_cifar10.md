@@ -6,7 +6,7 @@ model-name: AVA_cifar
 
 backbone-name: AVA_cifar
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

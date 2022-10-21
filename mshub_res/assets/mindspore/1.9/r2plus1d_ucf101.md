@@ -6,7 +6,7 @@ model-name: r2plus1d
 
 backbone-name: r2plus1d
 
-module-type: cv
+module-type: cv-video_classification
 
 fine-tunable: True
 

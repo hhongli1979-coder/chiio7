@@ -6,7 +6,7 @@ model-name: 3dcnn
 
 backbone-name: 3dcnn
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

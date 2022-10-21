@@ -6,7 +6,7 @@ model-name: HRNetW48_seg
 
 backbone-name: HRNetW48_seg
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

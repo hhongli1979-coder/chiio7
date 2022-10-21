@@ -6,7 +6,7 @@ model-name: single_path_nas
 
 backbone-name: single_path_nas
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: nima
 
 backbone-name: nima
 
-module-type: cv
+module-type: cv-image_quality_assessment
 
 fine-tunable: True
 

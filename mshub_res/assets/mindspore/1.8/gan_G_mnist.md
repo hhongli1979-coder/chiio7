@@ -6,7 +6,7 @@ model-name: gan
 
 backbone-name: gan
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

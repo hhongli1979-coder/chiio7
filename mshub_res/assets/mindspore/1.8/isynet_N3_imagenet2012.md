@@ -6,7 +6,7 @@ model-name: ISyNet
 
 backbone-name: ISyNet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

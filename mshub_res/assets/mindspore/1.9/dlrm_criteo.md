@@ -6,7 +6,7 @@ model-name: dlrm
 
 backbone-name: dlrm
 
-module-type: recommend
+module-type: recommend-click_through_rate_prediction
 
 fine-tunable: True
 

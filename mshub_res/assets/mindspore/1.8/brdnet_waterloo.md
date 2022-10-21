@@ -6,7 +6,7 @@ model-name: brdnet
 
 backbone-name: brdnet
 
-module-type: cv
+module-type: cv-image_denoise
 
 fine-tunable: True
 

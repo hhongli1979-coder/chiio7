@@ -6,7 +6,7 @@ model-name: SRGAN
 
 backbone-name: SRGAN
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

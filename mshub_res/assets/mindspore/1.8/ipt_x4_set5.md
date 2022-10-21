@@ -6,7 +6,7 @@ model-name: IPT
 
 backbone-name: IPT
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: ssd_ghostnet
 
 backbone-name: ssd_ghostnet
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: yolox
 
 backbone-name: yolox
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

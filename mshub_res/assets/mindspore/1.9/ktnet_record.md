@@ -6,7 +6,7 @@ model-name: ktnet
 
 backbone-name: ktnet
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

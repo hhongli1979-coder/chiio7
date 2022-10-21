@@ -6,7 +6,7 @@ model-name: wdsr
 
 backbone-name: wdsr
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: siamRPN
 
 backbone-name: siamRPN
 
-module-type: cv
+module-type: cv-object_tracking
 
 fine-tunable: True
 

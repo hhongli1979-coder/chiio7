@@ -6,7 +6,7 @@ model-name: Fat-DeepFFM
 
 backbone-name: Fat-DeepFFM
 
-module-type: recommend
+module-type: recommend-click_through_rate_prediction
 
 fine-tunable: True
 

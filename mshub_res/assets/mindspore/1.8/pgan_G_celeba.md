@@ -6,7 +6,7 @@ model-name: PGAN
 
 backbone-name: PGAN
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

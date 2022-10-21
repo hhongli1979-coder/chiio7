@@ -6,7 +6,7 @@ model-name: naml
 
 backbone-name: naml
 
-module-type: recommend
+module-type: recommend-recommender_system
 
 fine-tunable: True
 

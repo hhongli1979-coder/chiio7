@@ -6,7 +6,7 @@ model-name: centernet_det
 
 backbone-name: centernet_det
 
-module-type: cv
+module-type: cv-keypoint_detection
 
 fine-tunable: True
 

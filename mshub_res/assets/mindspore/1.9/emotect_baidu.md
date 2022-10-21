@@ -6,7 +6,7 @@ model-name: emotect
 
 backbone-name: emotect
 
-module-type: nlp
+module-type: nlp-emotion_classification
 
 fine-tunable: True
 

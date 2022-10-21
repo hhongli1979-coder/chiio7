@@ -6,7 +6,7 @@ model-name: AttGAN
 
 backbone-name: AttGAN
 
-module-type: cv
+module-type: cv-style_transfer
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: U-GAT-IT
 
 backbone-name: U-GAT-IT
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

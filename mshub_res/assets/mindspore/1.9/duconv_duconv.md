@@ -6,7 +6,7 @@ model-name: duconv
 
 backbone-name: duconv
 
-module-type: nlp
+module-type: nlp-dialogue
 
 fine-tunable: True
 

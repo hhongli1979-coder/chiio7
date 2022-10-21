@@ -6,7 +6,7 @@ model-name: rotate
 
 backbone-name: rotate
 
-module-type: nlp
+module-type: nlp-knowledge_graph_embedding
 
 fine-tunable: True
 

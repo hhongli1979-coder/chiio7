@@ -6,7 +6,7 @@ model-name: gnmt_v2
 
 backbone-name: gnmt_v2
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

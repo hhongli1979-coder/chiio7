@@ -6,7 +6,7 @@ model-name: VehicleNet
 
 backbone-name: VehicleNet
 
-module-type: cv
+module-type: cv-re_identification
 
 fine-tunable: True
 

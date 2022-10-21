@@ -6,7 +6,7 @@ model-name: ICNet
 
 backbone-name: ICNet
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

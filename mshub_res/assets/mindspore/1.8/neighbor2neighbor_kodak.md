@@ -6,7 +6,7 @@ model-name: Neighbor2Neighbor
 
 backbone-name: Neighbor2Neighbor
 
-module-type: cv
+module-type: cv-image_denoise
 
 fine-tunable: True
 

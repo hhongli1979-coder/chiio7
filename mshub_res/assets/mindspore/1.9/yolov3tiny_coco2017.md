@@ -6,7 +6,7 @@ model-name: yolov3_tiny
 
 backbone-name: yolov3_tiny
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

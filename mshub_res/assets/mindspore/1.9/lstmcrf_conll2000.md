@@ -6,7 +6,7 @@ model-name: lstm_crf
 
 backbone-name: lstm_crf
 
-module-type: nlp
+module-type: nlp-named_entity_recognition
 
 fine-tunable: True
 

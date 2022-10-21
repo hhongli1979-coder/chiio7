@@ -6,7 +6,7 @@ model-name: ADNet
 
 backbone-name: ADNet
 
-module-type: cv
+module-type: cv-object_tracking
 
 fine-tunable: True
 

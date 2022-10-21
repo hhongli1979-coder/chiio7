@@ -6,7 +6,7 @@ model-name: SinGAN
 
 backbone-name: SinGAN
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

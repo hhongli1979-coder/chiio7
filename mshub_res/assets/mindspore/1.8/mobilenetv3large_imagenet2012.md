@@ -6,7 +6,7 @@ model-name: mobilenetv3_large
 
 backbone-name: mobilenetv3_large
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

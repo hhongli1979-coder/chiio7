@@ -6,7 +6,7 @@ model-name: vgg16
 
 backbone-name: vgg16
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

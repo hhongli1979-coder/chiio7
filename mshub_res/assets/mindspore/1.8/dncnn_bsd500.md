@@ -6,7 +6,7 @@ model-name: DnCNN
 
 backbone-name: DnCNN
 
-module-type: cv
+module-type: cv-image_denoise
 
 fine-tunable: True
 

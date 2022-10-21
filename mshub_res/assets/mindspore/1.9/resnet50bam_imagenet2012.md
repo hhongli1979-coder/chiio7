@@ -6,7 +6,7 @@ model-name: resnet50_bam
 
 backbone-name: resnet50_bam
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

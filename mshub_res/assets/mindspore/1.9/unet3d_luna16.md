@@ -6,7 +6,7 @@ model-name: unet3d
 
 backbone-name: unet3d
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

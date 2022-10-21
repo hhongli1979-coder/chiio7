@@ -6,7 +6,7 @@ model-name: ssim-ae
 
 backbone-name: ssim-ae
 
-module-type: cv
+module-type: cv-defect_detection
 
 fine-tunable: True
 

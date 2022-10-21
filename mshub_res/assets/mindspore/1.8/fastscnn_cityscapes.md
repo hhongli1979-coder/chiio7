@@ -6,7 +6,7 @@ model-name: fastscnn
 
 backbone-name: fastscnn
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

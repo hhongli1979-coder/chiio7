@@ -6,7 +6,7 @@ model-name: mass
 
 backbone-name: mass
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

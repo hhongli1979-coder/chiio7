@@ -6,7 +6,7 @@ model-name: DDAG
 
 backbone-name: DDAG
 
-module-type: cv
+module-type: cv-re_identification
 
 fine-tunable: True
 

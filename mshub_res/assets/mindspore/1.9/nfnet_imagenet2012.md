@@ -6,7 +6,7 @@ model-name: NFNet
 
 backbone-name: NFNet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

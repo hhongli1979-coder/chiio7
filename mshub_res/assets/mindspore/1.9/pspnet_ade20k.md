@@ -6,7 +6,7 @@ model-name: PSPNet
 
 backbone-name: PSPNet
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: mnasnet
 
 backbone-name: mnasnet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

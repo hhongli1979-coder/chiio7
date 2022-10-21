@@ -6,7 +6,7 @@ model-name: ssd_mobilenetV2
 
 backbone-name: ssd_mobilenetV2
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

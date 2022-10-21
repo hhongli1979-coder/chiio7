@@ -6,7 +6,7 @@ model-name: HRNetW48_cls
 
 backbone-name: HRNetW48_cls
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 
