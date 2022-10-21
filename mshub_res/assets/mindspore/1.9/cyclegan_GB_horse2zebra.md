@@ -6,7 +6,7 @@ model-name: CycleGAN
 
 backbone-name: CycleGAN
 
-module-type: cv
+module-type: cv-style_transfer
 
 fine-tunable: True
 

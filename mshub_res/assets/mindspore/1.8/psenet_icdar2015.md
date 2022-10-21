@@ -6,7 +6,7 @@ model-name: psenet
 
 backbone-name: psenet
 
-module-type: cv
+module-type: cv-scene_text_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: IRN
 
 backbone-name: IRN
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

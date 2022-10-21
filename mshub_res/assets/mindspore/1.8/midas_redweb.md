@@ -6,7 +6,7 @@ model-name: midas
 
 backbone-name: midas
 
-module-type: cv
+module-type: cv-depth_estimation
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: DeepID
 
 backbone-name: DeepID
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

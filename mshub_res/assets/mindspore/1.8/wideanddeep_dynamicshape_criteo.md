@@ -6,7 +6,7 @@ model-name: wide_and_deep
 
 backbone-name: wide_and_deep
 
-module-type: recommend
+module-type: recommend-click_through_rate_prediction
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: csd
 
 backbone-name: csd
 
-module-type: cv
+module-type: cv-super_resolution
 
 fine-tunable: True
 

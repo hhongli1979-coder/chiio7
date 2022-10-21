@@ -6,7 +6,7 @@ model-name: Auto-DeepLab
 
 backbone-name: Auto-DeepLab
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

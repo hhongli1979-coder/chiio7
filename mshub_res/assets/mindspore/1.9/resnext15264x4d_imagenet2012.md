@@ -6,7 +6,7 @@ model-name: resnext152_64x4d
 
 backbone-name: resnext152_64x4d
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: inceptionv3
 
 backbone-name: inceptionv3
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

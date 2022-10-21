@@ -6,7 +6,7 @@ model-name: centerface
 
 backbone-name: centerface
 
-module-type: cv
+module-type: cv-object_detection
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: Deepsort
 
 backbone-name: Deepsort
 
-module-type: cv
+module-type: cv-object_tracking
 
 fine-tunable: True
 

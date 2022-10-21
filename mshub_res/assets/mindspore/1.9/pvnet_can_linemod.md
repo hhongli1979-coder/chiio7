@@ -6,7 +6,7 @@ model-name: pvnet
 
 backbone-name: pvnet
 
-module-type: cv
+module-type: cv-pose_estimation
 
 fine-tunable: True
 

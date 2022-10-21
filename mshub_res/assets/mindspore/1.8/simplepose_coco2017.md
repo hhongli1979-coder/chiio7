@@ -6,7 +6,7 @@ model-name: simple_pose
 
 backbone-name: simple_pose
 
-module-type: cv
+module-type: cv-keypoint_detection
 
 fine-tunable: True
 

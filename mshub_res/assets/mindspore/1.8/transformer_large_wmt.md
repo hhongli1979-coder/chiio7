@@ -6,7 +6,7 @@ model-name: transformer
 
 backbone-name: transformer
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

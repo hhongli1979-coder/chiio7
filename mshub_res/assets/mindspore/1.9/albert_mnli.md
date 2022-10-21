@@ -6,7 +6,7 @@ model-name: albert
 
 backbone-name: albert
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

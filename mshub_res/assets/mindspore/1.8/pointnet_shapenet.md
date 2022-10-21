@@ -6,7 +6,7 @@ model-name: pointnet
 
 backbone-name: pointnet
 
-module-type: cv
+module-type: cv-point_cloud_model
 
 fine-tunable: True
 

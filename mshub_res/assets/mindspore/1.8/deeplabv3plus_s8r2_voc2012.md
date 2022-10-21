@@ -6,7 +6,7 @@ model-name: deeplabv3plus
 
 backbone-name: deeplabv3plus
 
-module-type: cv
+module-type: cv-semantic_segmentation
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: convnext
 
 backbone-name: convnext
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

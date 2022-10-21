@@ -6,7 +6,7 @@ model-name: simple_baselines
 
 backbone-name: simple_baselines
 
-module-type: cv
+module-type: cv-pose_estimation
 
 fine-tunable: True
 

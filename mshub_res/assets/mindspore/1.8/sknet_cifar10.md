@@ -6,7 +6,7 @@ model-name: sknet
 
 backbone-name: sknet
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

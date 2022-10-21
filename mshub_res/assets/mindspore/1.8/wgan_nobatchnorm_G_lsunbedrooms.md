@@ -6,7 +6,7 @@ model-name: wgan
 
 backbone-name: wgan
 
-module-type: cv
+module-type: cv-image_generation
 
 fine-tunable: True
 

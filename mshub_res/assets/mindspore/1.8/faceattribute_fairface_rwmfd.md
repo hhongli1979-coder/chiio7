@@ -6,7 +6,7 @@ model-name: FaceAttribute
 
 backbone-name: FaceAttribute
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: StackedHourglass
 
 backbone-name: StackedHourglass
 
-module-type: cv
+module-type: cv-pose_estimation
 
 fine-tunable: True
 

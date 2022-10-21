@@ -6,7 +6,7 @@ model-name: ctcmodel
 
 backbone-name: ctcmodel
 
-module-type: audio
+module-type: audio-speech_recognition
 
 fine-tunable: True
 

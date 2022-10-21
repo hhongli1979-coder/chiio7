@@ -6,7 +6,7 @@ model-name: meta-baseline
 
 backbone-name: meta-baseline
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

@@ -6,7 +6,7 @@ model-name: vit_base
 
 backbone-name: vit_base
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

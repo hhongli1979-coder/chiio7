@@ -6,7 +6,7 @@ model-name: MCNN
 
 backbone-name: MCNN
 
-module-type: cv
+module-type: cv-crowd_counting
 
 fine-tunable: True
 

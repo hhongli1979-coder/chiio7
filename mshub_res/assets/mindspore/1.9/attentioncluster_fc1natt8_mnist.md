@@ -6,7 +6,7 @@ model-name: AttentionCluster
 
 backbone-name: AttentionCluster
 
-module-type: cv
+module-type: cv-video_classification
 
 fine-tunable: True
 

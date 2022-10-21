@@ -6,7 +6,7 @@ model-name: MVD
 
 backbone-name: MVD
 
-module-type: cv
+module-type: cv-re_identification
 
 fine-tunable: True
 

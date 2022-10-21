@@ -6,7 +6,7 @@ model-name: efficientnet-b3
 
 backbone-name: efficientnet-b3
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

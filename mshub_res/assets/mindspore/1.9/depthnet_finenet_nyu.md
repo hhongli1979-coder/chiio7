@@ -6,7 +6,7 @@ model-name: depthnet
 
 backbone-name: depthnet
 
-module-type: cv
+module-type: cv-depth_estimation
 
 fine-tunable: True
 

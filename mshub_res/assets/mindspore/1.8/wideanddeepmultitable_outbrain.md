@@ -6,7 +6,7 @@ model-name: wide_and_deep_multitable
 
 backbone-name: wide_and_deep_multitable
 
-module-type: recommend
+module-type: recommend-click_through_rate_prediction
 
 fine-tunable: True
 

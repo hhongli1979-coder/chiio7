@@ -6,7 +6,7 @@ model-name: tacotron2
 
 backbone-name: tacotron2
 
-module-type: audio
+module-type: audio-speech_synthesis
 
 fine-tunable: True
 

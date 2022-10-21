@@ -6,7 +6,7 @@ model-name: AutoSlim
 
 backbone-name: AutoSlim
 
-module-type: cv
+module-type: cv-neural_architecture_search
 
 fine-tunable: True
 

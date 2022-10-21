@@ -6,7 +6,7 @@ model-name: ManiDP
 
 backbone-name: ManiDP
 
-module-type: cv
+module-type: cv-scene_text_recognition
 
 fine-tunable: True
 

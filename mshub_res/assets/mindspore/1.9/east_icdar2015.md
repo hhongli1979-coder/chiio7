@@ -6,7 +6,7 @@ model-name: east
 
 backbone-name: east
 
-module-type: cv
+module-type: cv-scene_text_detection
 
 fine-tunable: True
 

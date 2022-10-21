@@ -6,7 +6,7 @@ model-name: ernie
 
 backbone-name: ernie
 
-module-type: nlp
+module-type: nlp-natural_language_understanding
 
 fine-tunable: True
 

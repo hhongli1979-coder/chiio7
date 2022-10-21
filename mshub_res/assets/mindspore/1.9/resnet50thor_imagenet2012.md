@@ -6,7 +6,7 @@ model-name: resnet50_thor
 
 backbone-name: resnet_thor
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

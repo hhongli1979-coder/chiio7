@@ -6,7 +6,7 @@ model-name: SE_ResNeXt50
 
 backbone-name: SE_ResNeXt50
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 

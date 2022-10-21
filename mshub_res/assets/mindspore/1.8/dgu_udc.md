@@ -6,7 +6,7 @@ model-name: dgu
 
 backbone-name: dgu
 
-module-type: nlp
+module-type: nlp-dialogue
 
 fine-tunable: True
 

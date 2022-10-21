@@ -6,7 +6,7 @@ model-name: resnet50_adv_pruning
 
 backbone-name: resnet50_adv_pruning
 
-module-type: cv
+module-type: cv-classification
 
 fine-tunable: True
 
