@@ -1,5 +1,3 @@
 PyYAML>=5.3
 mistune==2.0.3
 mindspore>=0.7.0
-numpy>=1.22.2 
-wheel>=0.38.0 
