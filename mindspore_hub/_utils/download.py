@@ -64,8 +64,8 @@ def _unpacking_targz(input_filename, save_path):
     Unpacking the input filename to dirs.
     """
     try:
-        t = tarfile.open(input_filename)
-        t.extractall(path=save_path)
+        with closing(tarfile.open(input_filename)) as archive:
+            archive.extractall(path=save_path)
     except Exception as e:
         raise OSError("Cannot untar file {} for - {}".format(input_filename, e))
 
