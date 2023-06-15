@@ -44,7 +44,6 @@ asset:
 
   description-set download: https://dingning97.github.io/imagenet-descriptions/
 
-
 license: Apache2.0
 
 summary: Model checkpoint for arxiv paper "GPT4Image: Can Large Pre-trained Models Help Vision Models on Perception Tasks?"
