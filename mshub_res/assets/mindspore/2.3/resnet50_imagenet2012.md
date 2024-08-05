@@ -12,7 +12,7 @@ fine-tunable: True
 
 model-version: 2.3
 
-train-dataset: imagenet2012
+train-dataset: ImageNet2012
 
 evaluation: top1acc76.76 | top5acc93.31
 
@@ -20,7 +20,7 @@ author: MindSpore team
 
 update-time: 2024-8-1
 
-repo-link: <https://github.com/mindspore-lab/mindcv/tree/main/configs/resnet>
+repo-link: <https://github.com/mindspore-lab/mindcv/tree/v0.4.0/configs/resnet>
 
 user-id: MindSpore
 
@@ -45,7 +45,7 @@ summary: resnet is used for cv
 
 This MindSpore Hub model uses the implementation of resnet from the MindSpore.
 
-resnet is a cv network. More details please refer to the MindSpore-Lab on github at [resnet](https://github.com/mindspore-lab/mindcv/tree/main/configs/resnet/README.md).
+resnet is a cv network. More details please refer to the MindSpore-Lab on GitHub at [resnet](https://github.com/mindspore-lab/mindcv/blob/v0.4.0/configs/resnet/README.md).
 
 All parameters in the module are trainable.
 
