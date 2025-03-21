@@ -20,7 +20,7 @@ author: MindSpore team
 
 update-time: 2025-03-10
 
-repo-link: <https://github.com/mindspore-lab/mindcv/tree/v0.4.0/configs/crossvit>
+repo-link: <https://github.com/mindspore-lab/mindcv/tree/v0.5.0/configs/crossvit>
 
 user-id: MindSpore
 
@@ -92,33 +92,33 @@ Please download the [ImageNet-1K](https://www.image-net.org/challenges/LSVRC/201
 
 - Distributed Training
 
-It is easy to reproduce the reported results with the pre-defined training recipe. For distributed training on multiple Ascend 910 devices, please run
+  It is easy to reproduce the reported results with the pre-defined training recipe. For distributed training on multiple Ascend 910 devices, please run
 
-```shell
-# distributed training on multiple Ascend devices
-mpirun -n 8 python train.py --config configs/crossvit/crossvit_15_ascend.yaml --data_dir /path/to/imagenet
-```
+  ```shell
+  # distributed training on multiple Ascend devices
+  mpirun -n 8 python train.py --config configs/crossvit/crossvit_15_ascend.yaml --data_dir /path/to/imagenet
+  ```
 
-> If the script is executed by the root user, the `--allow-run-as-root` parameter must be added to `mpirun`.
+  > If the script is executed by the root user, the `--allow-run-as-root` parameter must be added to `mpirun`.
 
-For detailed illustration of all hyper-parameters, please refer to [config.py](https://github.com/mindspore-lab/mindcv/blob/main/config.py).
+  For detailed illustration of all hyper-parameters, please refer to [config.py](https://github.com/mindspore-lab/mindcv/blob/main/config.py).
 
-**Note:** As the global batch size (batch_size x num_devices) is an important hyper-parameter, it is recommended to keep the global batch size unchanged for reproduction or adjust the learning rate linearly to a new global batch size.
+  **Note:** As the global batch size (batch_size x num_devices) is an important hyper-parameter, it is recommended to keep the global batch size unchanged for reproduction or adjust the learning rate linearly to a new global batch size.
 
 - Standalone Training
 
-If you want to train or finetune the model on a smaller dataset without distributed training, please run:
+  If you want to train or finetune the model on a smaller dataset without distributed training, please run:
 
-```shell
-# standalone training on a CPU/Ascend device
-python train.py --config configs/crossvit/crossvit_15_ascend.yaml --data_dir /path/to/dataset --distribute False
-```
+  ```shell
+  # standalone training on a CPU/Ascend device
+  python train.py --config configs/crossvit/crossvit_15_ascend.yaml --data_dir /path/to/dataset --distribute False
+  ```
 
 ### Validation
 
 To validate the accuracy of the trained model, you can use `validate.py` and parse the checkpoint path with `--ckpt_path`.
 
-```python
+```shell
 python validate.py -c configs/crossvit/crossvit_15_ascend.yaml --data_dir /path/to/imagenet --ckpt_path /path/to/ckpt
 ```
 
