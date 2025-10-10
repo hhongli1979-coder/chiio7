@@ -4,39 +4,19 @@
 
 model-name: res2net50
 
-backbone-name: res2net
-
 module-type: cv
 
-fine-tunable: True
-
-model-version: 2.5
-
 train-dataset: ImageNet2012
-
-evaluation: top1acc79.33 | top5acc94.64
 
 author: MindSpore team
 
 update-time: 2025-03-10
 
-repo-link: <https://github.com/mindspore-lab/mindcv/tree/v0.5.0/configs/res2net>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
-asset:
-
-- file-format: ckpt
-  asset-link: <https://download-mindspore.osinfra.cn/toolkits/mindcv/res2net/res2net50-aa758355-910v2.ckpt>
-  asset-sha256: aa758355
-
 license: Apache2.0
-
-summary: res2net is used for cv
 
 ---
 
@@ -46,9 +26,13 @@ summary: res2net is used for cv
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindcv: 0.5.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
+
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
 ## Introduction
 

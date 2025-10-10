@@ -1,16 +1,10 @@
-# Hunyuan3D
+# Hunyuan3D-1.0
 
 ---
 
-model-name: Hunyuan3D
-
-backbone-name: diffusion
+model-name: Hunyuan3D-1.0
 
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/hunyuan3d_1>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: Hunyuan3D is a unified framework for text-to-3D and image-to-3D generation
 
 ---
 
@@ -73,13 +61,19 @@ Differences from original [Hunyuan3D-1.0](https://github.com/Tencent/Hunyuan3D-1
 
 ### Requirements
 
-| mindspore | ascend driver | firmware    | cann toolkit/kernel |
-| --------- | ------------- | ----------- | ------------------- |
-| 2.5.0     | 24.1RC2       | 7.3.0.1.231 | 8.0.RC3.beta1       |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1RC2
+- firmware: 7.3.0.1.231
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-### Dependencies
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-```shell
+To install related packages:
+
+```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/hunyuan3d_1
 pip install -r requirements.txt
 ```
 

@@ -4,13 +4,7 @@
 
 model-name: HunyuanVideo-I2V
 
-backbone-name: transformer
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/hunyuanvideo-i2v>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: HunyuanVideo-I2V is used for image-to-video generation
 
 ---
 
@@ -51,51 +39,50 @@ Here is the development plan of the project:
 
 ## 📦 Requirements
 
-<div align="center">
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.RC2
+- firmware: 7.5.0.2.220
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-| MindSpore | Ascend Driver |  Firmware   | CANN toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |   24.1.RC2    | 7.5.0.2.220 |    8.0.RC3.beta1    |
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-</div>
+To install related packages:
 
-1. Install
-   [CANN 8.0.RC3.beta1](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.0.RC3.beta1)
-   and MindSpore according to the [official instructions](https://www.mindspore.cn/install).
-2. Install requirements
+```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/hunyuanvideo-i2v
+pip install -r requirements.txt
+```
 
-   ```shell
-   pip install -r requirements.txt
-   ```
+In case `decord` package is not available, try `pip install eva-decord`.
+For EulerOS, instructions on ffmpeg and decord installation are as follows.
 
-   In case `decord` package is not available, try `pip install eva-decord`.
-   For EulerOS, instructions on ffmpeg and decord installation are as follows.
+<details onclose>
+<summary>How to install ffmpeg and decord</summary>
 
-   <details onclose>
-   <summary>How to install ffmpeg and decord</summary>
+```shell
+1. install ffmpeg 4, referring to https://ffmpeg.org/releases
+   wget https://ffmpeg.org/releases/ffmpeg-4.0.1.tar.bz2 --no-check-certificate
+   tar -xvf ffmpeg-4.0.1.tar.bz2
+   mv ffmpeg-4.0.1 ffmpeg
+   cd ffmpeg
+   ./configure --enable-shared         # --enable-shared is needed for sharing libavcodec with decord
+   make -j 64
+   make install
 
-   ```shell
-   1. install ffmpeg 4, referring to https://ffmpeg.org/releases
-       wget https://ffmpeg.org/releases/ffmpeg-4.0.1.tar.bz2 --no-check-certificate
-       tar -xvf ffmpeg-4.0.1.tar.bz2
-       mv ffmpeg-4.0.1 ffmpeg
-       cd ffmpeg
-       ./configure --enable-shared         # --enable-shared is needed for sharing libavcodec with decord
-       make -j 64
-       make install
+2. install decord, referring to https://github.com/dmlc/decord?tab=readme-ov-file#install-from-source
+   git clone --recursive https://github.com/dmlc/decord
+   cd decord
+   rm build && mkdir build && cd build
+   cmake .. -DUSE_CUDA=0 -DCMAKE_BUILD_TYPE=Release
+   make -j 64
+   make install
+   cd ../python
+   python3 setup.py install --user
+```
 
-   2. install decord, referring to https://github.com/dmlc/decord?tab=readme-ov-file#install-from-source
-       git clone --recursive https://github.com/dmlc/decord
-       cd decord
-       rm build && mkdir build && cd build
-       cmake .. -DUSE_CUDA=0 -DCMAKE_BUILD_TYPE=Release
-       make -j 64
-       make install
-       cd ../python
-       python3 setup.py install --user
-   ```
-
-   </details>
+</details>
 
 ## 🎥 Demo
 

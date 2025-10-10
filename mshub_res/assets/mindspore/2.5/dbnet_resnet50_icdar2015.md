@@ -4,39 +4,19 @@
 
 model-name: dbnet_resnet50
 
-backbone-name: resnet50
-
 module-type: cv
 
-fine-tunable: True
-
-model-version: 2.5
-
 train-dataset: ICDAR2015
-
-evaluation: Recall81.15 | Precision87.63 | F-score84.26
 
 author: MindSpore team
 
 update-time: 2025-03-10
 
-repo-link: <https://github.com/mindspore-lab/mindocr/tree/v0.5.0/configs/det/dbnet>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
-asset:
-
-- file-format: ckpt
-  asset-link: <https://download-mindspore.osinfra.cn/toolkits/mindocr/dbnet/dbnet_resnet50-e10bad35-910v2.ckpt>
-  asset-sha256: e10bad35
-
 license: Apache2.0
-
-summary: dbnet_resnet50 is used for cv
 
 ---
 
@@ -98,9 +78,13 @@ DBNet may generate inaccurate or discrete bounding boxes.
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindocr: 0.5.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
+
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
 ## Quick Start
 

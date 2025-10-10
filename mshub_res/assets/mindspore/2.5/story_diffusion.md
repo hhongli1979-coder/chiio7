@@ -4,13 +4,7 @@
 
 model-name: StoryDiffusion
 
-backbone-name: stable-diffusion
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/story_diffusion>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: StoryDiffusion is a model for consistent long-range image and video generation
 
 ---
 
@@ -53,23 +41,20 @@ The current implementation only supports text-to-image generation with consisten
 
 ## 📦 Requirements
 
-<div align="center">
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.RC2
+- firmware: 7.5.0.2.220
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |   24.1.RC2    | 7.5.0.2.220 |    8.0.RC3.beta1    |
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-</div>
+To install related packages:
 
-## Installation
-
-1. Use python>=3.9 [[install]](https://www.python.org/downloads/)
-
-2. Please install MindSpore 2.5.0 according to the [MindSpore official website](https://www.mindspore.cn/install/) and install [CANN 8.0.RC3.beta1](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.0.RC3.beta1) as recommended by the official installation website.
-
-3. Install requirements
-
-```bash
+```shell
+# NOTE: python>=3.9.
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/story_diffusion
 pip install -r requirements.txt
 ```
 

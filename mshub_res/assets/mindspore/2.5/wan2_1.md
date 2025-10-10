@@ -4,13 +4,7 @@
 
 model-name: Wan2.1
 
-backbone-name: transformer
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/wan2_1>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: Wan2.1 is an open and advanced large-scale video generative model
 
 ---
 
@@ -113,22 +101,20 @@ The following videos are generated based on MindSpore and Ascend Atlas 800T A2 m
 
 The code is tested in the following environments
 
-| mindspore | ascend driver | firmware | cann toolkit/kernel |
-| :-------: | :-----------: | :------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.35.23  |    8.0.RC3.beta1    |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.35.23
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-### Installation
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-Clone the repo:
+To install related packages:
 
-```shell
-git clone https://github.com/mindspore-lab/mindone
+```bash
+# NOTE: python>=3.7.
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
 cd mindone/examples/wan2_1
-```
-
-Install dependencies:
-
-```shell
 pip install -r requirements.txt
 ```
 

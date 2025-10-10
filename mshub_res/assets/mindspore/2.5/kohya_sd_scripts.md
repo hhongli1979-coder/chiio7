@@ -4,13 +4,7 @@
 
 model-name: Kohya-SD-Scripts
 
-backbone-name: stable-diffusion
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: pokemon_blip
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-03-10
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/kohya_sd_scripts>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: Kohya SD Scripts is a collection of training scripts for Stable Diffusion models
 
 ---
 
@@ -46,31 +34,20 @@ Currently, we support
 
 ## Requirements
 
-The scripts work on Ascend Atlas 800T A2 machines.
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.RC2
+- firmware: 7.5.0.2.220
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-| MindSpore | Ascend Driver |  Firmware   | CANN toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |   24.1.RC2    | 7.5.0.2.220 |    8.0.RC3.beta1    |
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-Check your versions by running the following commands. The default installation path of CANN is usually `/usr/local/Ascend/ascend-toolkit` unless you specify a custom one.
-
-```bash
-cat /usr/local/Ascend/ascend-toolkit/latest/version.cfg
-
-python -c "import mindspore;mindspore.set_context(device_target='Ascend');mindspore.run_check()"
-```
-
-To ensure you can successfully run the latest versions of the example scripts, we highly recommend **installing from source** and keeping the installation up to date as we update the example scripts frequently and install some example-specific requirements. To do this, execute the following steps in a new virtual environment:
+To install related packages:
 
 ```bash
-git clone https://github.com/mindspore-lab/mindone
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
 cd mindone
 pip install .
-```
-
-Enter in the example folder `examples/kohya_sd_scripts` and install the requirements.
-
-```bash
 cd examples/kohya_sd_scripts
 pip install -r requirements.txt
 ```

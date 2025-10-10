@@ -4,13 +4,7 @@
 
 model-name: Qwen2-VL
 
-backbone-name: transformer
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/qwen2_vl>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
-license: Tongyi Qianwen License
-
-summary: Qwen2-VL is a multimodal vision-language model supporting text, image, and video inputs
+license: Apache2.0
 
 ---
 
@@ -45,13 +33,18 @@ summary: Qwen2-VL is a multimodal vision-language model supporting text, image, 
 
 ## Requirements
 
-| mindspore | ascend driver | firmware    | cann toolkit/kernel |
-| --------- | ------------- | ----------- | ------------------- |
-| 2.5.0     | 24.1RC3       | 7.3.0.1.231 | 8.0.RC3.beta1       |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1RC3
+- firmware: 7.3.0.1.231
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-### Installation
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-```shell
+To install related packages:
+
+```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
 cd examples/transformers/qwen2-vl
 pip install requirements.txt
 # NOTE: transformers requires >=4.45.0

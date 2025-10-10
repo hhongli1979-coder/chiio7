@@ -4,39 +4,19 @@
 
 model-name: yolov3_darknet53
 
-backbone-name: yolov3
-
 module-type: cv
 
-fine-tunable: True
-
-model-version: 2.5
-
 train-dataset: COCO2017
-
-evaluation: mAP46.6
 
 author: MindSpore team
 
 update-time: 2025-03-10
 
-repo-link: <https://github.com/mindspore-lab/mindyolo/tree/v0.5.0/configs/yolov3>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
-asset:
-
-- file-format: ckpt
-  asset-link: <https://download-mindspore.osinfra.cn/toolkits/mindyolo/yolov3/yolov3-darknet53_300e_mAP455-81895f09-910v2.ckpt>
-  asset-sha256: 81895f09
-
 license: Apache2.0
-
-summary: yolov3 is used for cv
 
 ---
 
@@ -54,9 +34,13 @@ We present some updates to YOLO! We made a bunch of little design changes to mak
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindyolo: 0.5.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
+
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
 ## Quick Start
 

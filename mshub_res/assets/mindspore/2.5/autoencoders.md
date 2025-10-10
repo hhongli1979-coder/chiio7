@@ -4,33 +4,19 @@
 
 model-name: AutoEncoders
 
-backbone-name: vae
-
 module-type: mm
 
-fine-tunable: True
-
-model-version: 2.5
-
 train-dataset: CelebA-HQ
-
-evaluation: PSNR32.58 | SSIM0.91
 
 author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/autoencoders>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: AutoEncoders is used for image reconstruction and generation
 
 ---
 
@@ -46,11 +32,19 @@ This repository contains SoTA image and video autoencoders and their training an
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |   24.1.RC3    | 7.3.0.1.231 |    8.0.RC3.beta1    |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.RC3
+- firmware: 7.3.0.1.231
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-```shell
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
+
+To install related packages:
+
+```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/autoencoders
 pip install -r requirements.txt
 ```
 
