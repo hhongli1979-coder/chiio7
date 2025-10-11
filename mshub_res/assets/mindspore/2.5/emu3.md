@@ -4,13 +4,7 @@
 
 model-name: Emu3
 
-backbone-name: transformer
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/emu3>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: Emu3 is a multimodal model for text-to-image generation and vision-language understanding
 
 ---
 
@@ -77,15 +65,18 @@ Image VQA:
 
 ### Requirements
 
-| mindspore | ascend driver | firmware    | cann toolkit/kernel |
-| --------- | ------------- | ----------- | ------------------- |
-| 2.5.0     | 24.1RC2       | 7.3.0.1.231 | 8.0.RC3.beta1       |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1RC2
+- firmware: 7.3.0.1.231
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-### Dependencies
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-Enter this directory and install required packages:
+To install related packages:
 
-```shell
+```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
 cd mindone
 pip install -e .[training]
 cd examples/emu3

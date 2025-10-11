@@ -4,13 +4,7 @@
 
 model-name: HunyuanDiT
 
-backbone-name: transformer
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/hunyuan_dit>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: HunyuanDiT is a multi-resolution diffusion transformer with fine-grained Chinese understanding
 
 ---
 
@@ -39,38 +27,21 @@ summary: HunyuanDiT is a multi-resolution diffusion transformer with fine-graine
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1RC2    | 7.3.0.1.231 |     8.0.0.beta1     |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1RC2
+- firmware: 7.3.0.1.231
+- cann toolkit/kernel: 8.0.0.beta1
 
-## Features
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-- HunyuanDiT with the following features
-    - ✔ mT5 TextEncoder model inference.
-    - ✔ Acceleration methods: flash attention, mixed precision, etc..
-    - ✔ Hunyuan-DiT-v1.0, Hunyuan-DiT-v1.1, and Hunyuan-DiT-v1.2 inference.
-    - ✔ Hunyuan-DiT-v1.2 training.
-    - ✔ ControlNet inference.
-
-### TODO
-
-- ✖ EMA
-- ✖ ControlNet training
-- ✖ Enhance prompt
-
-## Dependencies and Installation
-
-Begin by cloning the repository:
-
-```shell
-git clone https://github.com/mindspore-lab/mindone
-cd mindone
-pip install .
-```
-
-Then cd in the example folder `examples/hunyuan_dit` and run
+To install related packages:
 
 ```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone
+pip install .
+cd examples/hunyuan_dit
 pip install -r requirements.txt
 ```
 
@@ -87,6 +58,21 @@ huggingface-cli download Tencent-Hunyuan/HunyuanDiT-v1.2 --local-dir ./ckpts
 Currently, MindONE/Hunyuan-DiT only supports loading checkpoints through `safetensors`, so when the loaded weight type is `bin`, conversion is required, which can be done through [safetensors/convert](https://huggingface.co/spaces/safetensors/convert).
 
 ---
+
+## Features
+
+- HunyuanDiT with the following features
+    - ✔ mT5 TextEncoder model inference.
+    - ✔ Acceleration methods: flash attention, mixed precision, etc..
+    - ✔ Hunyuan-DiT-v1.0, Hunyuan-DiT-v1.1, and Hunyuan-DiT-v1.2 inference.
+    - ✔ Hunyuan-DiT-v1.2 training.
+    - ✔ ControlNet inference.
+
+### TODO
+
+- ✖ EMA
+- ✖ ControlNet training
+- ✖ Enhance prompt
 
 ## Training
 

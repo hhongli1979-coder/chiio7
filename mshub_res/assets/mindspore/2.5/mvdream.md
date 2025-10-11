@@ -4,13 +4,7 @@
 
 model-name: MVDream
 
-backbone-name: stable-diffusion
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: UCF-10
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/mvdream>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: MVDream is a diffusion model for multi-view consistent 3D generation
 
 ---
 
@@ -49,13 +37,21 @@ There are two main folders for the mvdream developments. They are respectively:
 
 ## Requirements
 
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.RC2
+- firmware: 7.3.0.1.231
+- cann toolkit/kernel: 8.0.RC3.beta1
+
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
+
+To install related packages:
+
 ```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/mvdream
 pip install -r requirements.txt
 ```
-
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |   24.1.RC2    | 7.3.0.1.231 |    8.0.RC3.beta1    |
 
 ## Inference
 

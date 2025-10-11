@@ -4,13 +4,7 @@
 
 model-name: AnimateDiff
 
-backbone-name: stable-diffusion
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: WebVid
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/animatediff>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: AnimateDiff is used for text-to-video generation
 
 ---
 
@@ -46,13 +34,19 @@ This repository is the MindSpore implementation of [AnimateDiff](https://arxiv.o
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
 
-To install other dependent packages:
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
+
+To install related packages:
 
 ```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/animatediff
 pip install -r requirements.txt
 ```
 

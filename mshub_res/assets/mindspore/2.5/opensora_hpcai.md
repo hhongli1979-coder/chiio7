@@ -4,13 +4,7 @@
 
 model-name: OpenSora-HPCAI
 
-backbone-name: transformer
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: UCF-101
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/opensora_hpcai>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: OpenSora-HPCAI is a large video generation model for text-to-video generation
 
 ---
 
@@ -53,9 +41,49 @@ Open-Sora is still at an early stage and under active development.
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.0.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.0.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
+
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
+
+To install related packages:
+
+```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/opensora_hpcai
+pip install -r requirements.txt
+```
+
+In case `decord` package is not available, try `pip install eva-decord`.
+For EulerOS, instructions on ffmpeg and decord installation are as follows.
+
+<details onclose>
+<summary>How to install ffmpeg and decord</summary>
+
+```shell
+1. install ffmpeg 4, referring to https://ffmpeg.org/releases
+    wget https://ffmpeg.org/releases/ffmpeg-4.0.1.tar.bz2 --no-check-certificate
+    tar -xvf ffmpeg-4.0.1.tar.bz2
+    mv ffmpeg-4.0.1 ffmpeg
+    cd ffmpeg
+    ./configure --enable-shared         # --enable-shared is needed for sharing libavcodec with decord
+    make -j 64
+    make install
+2. install decord, referring to https://github.com/dmlc/decord?tab=readme-ov-file#install-from-source
+    git clone --recursive https://github.com/dmlc/decord
+    cd decord
+    rm build && mkdir build && cd build
+    cmake .. -DUSE_CUDA=0 -DCMAKE_BUILD_TYPE=Release
+    make -j 64
+    make install
+    cd ../python
+    python3 setup.py install --user
+```
+
+</details>
 
 ## 🎥 Demo
 
@@ -200,7 +228,7 @@ Videos are downsampled to `.gif` for display. Click for original videos. Prompts
 
 ## Contents
 
-- [Installation](#installation)
+- [Installation](#requirements)
 - [Model Weights](#model-weights)
 - [Inference](#inference)
 - [Data Processing](#data-processing)
@@ -214,46 +242,6 @@ Videos are downsampled to `.gif` for display. Click for original videos. Prompts
 Other useful documents and links are listed below.
 
 - Repo structure: [structure.md](docs/structure.md)
-
-## Installation
-
-1. Please install MindSpore 2.5.0 according to the [MindSpore official website](https://www.mindspore.cn/install/) and
-   install [CANN 8.0.0.beta1](https://www.hiascend.com/developer/download/community/result?module=cann&cann=8.0.0.beta1)
-   as recommended by the official installation website.
-
-2. Install requirements
-
-```shell
-pip install -r requirements.txt
-```
-
-In case `decord` package is not available, try `pip install eva-decord`.
-For EulerOS, instructions on ffmpeg and decord installation are as follows.
-
-<details onclose>
-<summary>How to install ffmpeg and decord</summary>
-
-```shell
-1. install ffmpeg 4, referring to https://ffmpeg.org/releases
-    wget https://ffmpeg.org/releases/ffmpeg-4.0.1.tar.bz2 --no-check-certificate
-    tar -xvf ffmpeg-4.0.1.tar.bz2
-    mv ffmpeg-4.0.1 ffmpeg
-    cd ffmpeg
-    ./configure --enable-shared         # --enable-shared is needed for sharing libavcodec with decord
-    make -j 64
-    make install
-2. install decord, referring to https://github.com/dmlc/decord?tab=readme-ov-file#install-from-source
-    git clone --recursive https://github.com/dmlc/decord
-    cd decord
-    rm build && mkdir build && cd build
-    cmake .. -DUSE_CUDA=0 -DCMAKE_BUILD_TYPE=Release
-    make -j 64
-    make install
-    cd ../python
-    python3 setup.py install --user
-```
-
-</details>
 
 ## Model Weights
 
