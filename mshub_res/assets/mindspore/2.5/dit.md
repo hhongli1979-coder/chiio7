@@ -4,31 +4,19 @@
 
 model-name: DiT
 
-backbone-name: transformer
-
 module-type: mm
 
-fine-tunable: True
-
-model-version: 2.5
-
-train-dataset: ImageNet
+train-dataset: ImageNet2012
 
 author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/dit>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: DiT is used for image generation with transformer-based diffusion models
 
 ---
 
@@ -53,13 +41,19 @@ In this tutorial, we will introduce how to run inference and finetuning experime
 
 ### Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
 
-### Environment Setup
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-```shell
+To install related packages:
+
+```bash
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/dit
 pip install -r requirements.txt
 ```
 

@@ -4,31 +4,19 @@
 
 model-name: FiT
 
-backbone-name: transformer
-
 module-type: mm
 
-fine-tunable: True
-
-model-version: 2.5
-
-train-dataset: ImageNet
+train-dataset: ImageNet2012
 
 author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/fit>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: FiT is a flexible vision transformer for diffusion models with unrestricted resolutions
 
 ---
 
@@ -44,13 +32,22 @@ Nature is infinitely resolution-free. In the context of this reality, existing d
 
 ### Requirements
 
-| mindspore | ascend driver |  firmware  | cann toolkit/kernel |
-| :-------: | :-----------: | :--------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.22 |     8.0.0.beta1     |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.22
+- cann toolkit/kernel: 8.0.0.beta1
 
-Python: 3.9 or later.
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-Then run `pip install -r requirements.txt` to install the necessary packages.
+To install related packages:
+
+```shell
+# NOTE: python>=3.9.
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/fit
+pip install -r requirements.txt
+```
 
 ## Training with ImageNet format
 

@@ -1,16 +1,10 @@
-# Janus
+# Janus-Pro
 
 ---
 
 model-name: Janus-Pro
 
-backbone-name: transformer
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/janus>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: Janus is a unified multimodal understanding and generation model
 
 ---
 
@@ -100,17 +88,20 @@ huggingface-cli download deepseek-ai/Janus-Pro-7B --revision refs/pr/110 --local
 
 ### Requirements
 
-The code is tested in the following environments
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.35.23
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-| mindspore | ascend driver | firmware | cann toolkit/kernel |
-| :-------: | :-----------: | :------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.35.23  |    8.0.RC3.beta1    |
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-### Installation
-
-On the basis of `Python >= 3.8` environment, install the necessary dependencies by running the following command:
+To install related packages:
 
 ```shell
+# NOTE: python>=3.8.
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/janus
 pip install -e .
 ```
 

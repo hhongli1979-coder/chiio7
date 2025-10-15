@@ -4,13 +4,7 @@
 
 model-name: VideoComposer
 
-backbone-name: diffusion
-
 module-type: mm
-
-fine-tunable: True
-
-model-version: 2.5
 
 train-dataset: N/A
 
@@ -18,17 +12,11 @@ author: MindSpore team
 
 update-time: 2025-04-22
 
-repo-link: <https://github.com/mindspore-lab/mindone/tree/v0.3.0/examples/videocomposer>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
 license: Apache2.0
-
-summary: VideoComposer is a compositional video synthesis model with motion controllability
 
 ---
 
@@ -180,17 +168,21 @@ MindSpore implementation & optimization of [VideoComposer: Compositional Video S
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|    2.5    |   24.1.RC2    | 7.3.0.1.231 |    8.0.RC3.beta1    |
+- mindone: 0.3.0
+- mindspore: 2.5
+- ascend driver: 24.1.RC2
+- firmware: 7.3.0.1.231
+- cann toolkit/kernel: 8.0.RC3.beta1
 
-Python: 3.7 or higher.
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
-Then run `pip install -r requirements.txt` to install the necessary packages.
+To install related packages:
 
-For `ffmpeg`, install by
-
-```shell
+```bash
+# NOTE: python>=3.7.
+git clone https://github.com/mindspore-lab/mindone.git -b v0.3.0
+cd mindone/examples/videocomposer
+pip install -r requirements.txt
 conda install ffmpeg
 ```
 

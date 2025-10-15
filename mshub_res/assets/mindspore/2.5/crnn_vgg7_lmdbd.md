@@ -4,39 +4,19 @@
 
 model-name: crnn_vgg7
 
-backbone-name: vgg7
-
 module-type: cv
 
-fine-tunable: True
-
-model-version: 2.5
-
 train-dataset: LMDBDataset
-
-evaluation: acc81.3
 
 author: MindSpore team
 
 update-time: 2025-03-10
 
-repo-link: <https://github.com/mindspore-lab/mindocr/tree/v0.5.0/configs/rec/crnn>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
-asset:
-
-- file-format: ckpt
-  asset-link: <https://download-mindspore.osinfra.cn/toolkits/mindocr/crnn/crnn_vgg7-6faf1b2d-910v2.ckpt>
-  asset-sha256: 6faf1b2d
-
 license: Apache2.0
-
-summary: crnn_vgg7 is used for cv
 
 ---
 
@@ -65,9 +45,13 @@ As shown in the architecture graph (Figure 1), CRNN firstly extracts a feature s
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindocr: 0.5.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
+
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
 ## Quick Start
 

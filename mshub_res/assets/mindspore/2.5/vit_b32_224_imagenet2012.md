@@ -4,39 +4,19 @@
 
 model-name: vit_b32_224
 
-backbone-name: vit
-
 module-type: cv
 
-fine-tunable: True
-
-model-version: 2.5
-
 train-dataset: ImageNet2012
-
-evaluation: top1acc77.53 | top5acc93.20
 
 author: MindSpore team
 
 update-time: 2025-03-10
 
-repo-link: <https://github.com/mindspore-lab/mindcv/tree/v0.5.0/configs/vit>
-
 user-id: MindSpore
-
-used-for: inference
 
 mindspore-version: 2.5
 
-asset:
-
-- file-format: ckpt
-  asset-link: <https://download-mindspore.osinfra.cn/toolkits/mindcv/vit/vit_b_32_224-a2165e72-910v2.ckpt>
-  asset-sha256: a2165e72
-
 license: Apache2.0
-
-summary: vit is used for cv
 
 ---
 
@@ -48,9 +28,13 @@ summary: vit is used for cv
 
 ## Requirements
 
-| mindspore | ascend driver |  firmware   | cann toolkit/kernel |
-| :-------: | :-----------: | :---------: | :-----------------: |
-|   2.5.0   |    24.1.0     | 7.5.0.3.220 |     8.0.0.beta1     |
+- mindcv: 0.5.0
+- mindspore: 2.5
+- ascend driver: 24.1.0
+- firmware: 7.5.0.3.220
+- cann toolkit/kernel: 8.0.0.beta1
+
+To install mindspore and ascend cann, please refer to [mindspore install](https://www.mindspore.cn/install).
 
 ## Introduction
 
