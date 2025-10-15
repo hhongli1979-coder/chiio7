@@ -39,7 +39,7 @@ To install mindspore and ascend cann, please refer to [mindspore install](https:
 PVT is a general backbone network for dense prediction without convolution operation. PVT introduces a pyramid structure
 in Transformer to generate multi-scale feature maps for dense prediction tasks. PVT uses a gradual reduction strategy to
 control the size of the feature maps through the patch embedding layer, and proposes a spatial reduction attention (SRA)
-layer to replace the traditional multi head attention layer in the encoder, which greatly reduces the computing/memory
+layer to replace the traditional multi-head attention layer in the encoder, which greatly reduces the computing/memory
 overhead.[[1](#references)]
 
 ![PVT](https://user-images.githubusercontent.com/74176172/210046926-2322161b-a963-4603-b3cb-86ecdca41262.png)
@@ -83,7 +83,7 @@ and validation.
   msrun --bind_core=True --worker_num 8 python train.py --config configs/pvt/pvt_tiny_ascend.yaml --data_dir /path/to/imagenet
   ```
 
-  > If use Ascend 910 devices, need to open SATURATION_MODE via `export MS_ASCEND_CHECK_OVERFLOW_MODE="SATURATION_MODE"`
+  > If you use Ascend 910 devices, need to open SATURATION_MODE via `export MS_ASCEND_CHECK_OVERFLOW_MODE="SATURATION_MODE"`
 
   For detailed illustration of all hyper-parameters, please refer
   to [config.py](https://github.com/mindspore-lab/mindcv/blob/main/config.py).

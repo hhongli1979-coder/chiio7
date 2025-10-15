@@ -55,7 +55,7 @@ pip install -r requirements.txt
 
 ## Inference
 
-The pretrained stable-diffusion-v2.1 model with multiview finetuning will be automatically downloaded out-of-box with the inference t2i script via huggingface, no need to explicitly doing a manual download. Users are expected to do the _th-ms_ ckpt conversion.
+The pretrained stable-diffusion-v2.1 model with multiview finetuning will be automatically downloaded out-of-box with the inference t2i script via huggingface, no need to explicitly do a manual download. Users are expected to do the _th-ms_ ckpt conversion.
 
 ```bash
 cd MVDream
@@ -107,7 +107,7 @@ The videos [here](#training-1) will be generated. Color mesh extractions are als
 
 ### Training
 
-|                         Input Prompt                         |                                  Rendererd MView Video                                   |                           3D Mesh Generation in Color                           |
+|                         Input Prompt                         |                                  Rendered MView Video                                   |                           3D Mesh Generation in Color                           |
 |:------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------:|
 |               an astronaut riding a horse                    | [video](https://github.com/user-attachments/assets/fb424c82-7262-4591-b182-8e9f4789f6f8) | [3D model](https://sketchfab.com/models/2191db5b61834839aac5238f60d70e59/embed) |
 | Michelangelo style statue of dog reading news on a cellphone | [video](https://github.com/user-attachments/assets/80d11282-4a5d-4b5a-9c68-3dc5dd16fb00) | [3D model](https://sketchfab.com/models/c21773f276884a5db7d47e41926645e4/embed) |
@@ -135,7 +135,7 @@ Experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.5.0 pyn
 
 ## Tips
 
-- **Preview**. Generating 3D content with SDS would a take a lot of time. So The authors suggest to use the 2D multi-view image generation [MVDream](MVDream) to test if the model can really understand the text before using it for 3D generation.
+- **Preview**. Generating 3D content with SDS would take a lot of time. So the authors suggest to use the 2D multi-view image generation [MVDream](MVDream) to test if the model can really understand the text before using it for 3D generation.
 - **Rescale Factor**. The authors introduce rescale adjustment from [Shanchuan et al.](https://arxiv.org/abs/2305.08891) to alleviate the texture over-saturation from large CFG guidance. However, in some cases, the authors find it to cause floating noises in the generated scene and consequently OOM issue. Therefore the authors reduce the rescale factor from 0.7 in original paper to 0.5. However, if you still encounter such a problem, please try to further reduce `system.guidance.recon_std_rescale=0.3`.
 
 ## Future Works

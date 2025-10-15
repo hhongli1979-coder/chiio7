@@ -39,14 +39,14 @@ To install mindspore and ascend cann, please refer to [mindspore install](https:
 A key point was raised in ShuffleNetV2, where previous lightweight networks were guided by computing an indirect measure
 of network complexity, namely FLOPs. The speed of lightweight networks is described by calculating the amount of
 floating point operations. But the speed of operation was never considered directly. The running speed in mobile devices
-needs to consider not only FLOPs, but also other factors such as memory accesscost and platform characterics.
+needs to consider not only FLOPs, but also other factors such as memory access cost and platform characteristics.
 
 Therefore, based on these two principles, ShuffleNetV2 proposes four effective network design principles.
 
 - MAC is minimized when the input feature matrix of the convolutional layer is equal to the output feature
-  matrixchannel (when FLOPs are kept constant).
+  matrix channel (when FLOPs are kept constant).
 - MAC increases when the groups of GConv increase (while keeping FLOPs constant).
-- the higher the fragmentation of the network design, the slower the speed.
+- The higher the fragmentation of the network design, the slower the speed.
 - The impact of Element-wise operation is not negligible.
 
 <p align="center">
@@ -68,7 +68,7 @@ Experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.5.0 gra
 
 ### Notes
 
-- All models are trained on ImageNet-1K training set and the top-1 accuracy is reported on the validatoin set.
+- All models are trained on ImageNet-1K training set and the top-1 accuracy is reported on the validation set.
 - top-1 and top-5: Accuracy reported on the validation set of ImageNet-1K.
 
 ## Quick Start

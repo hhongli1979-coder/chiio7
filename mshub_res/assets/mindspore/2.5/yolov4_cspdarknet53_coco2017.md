@@ -29,7 +29,7 @@ license: Apache2.0
 There are a huge number of features which are said to
 improve Convolutional Neural Network (CNN) accuracy.
 Practical testing of combinations of such features on large
-datasets, and theoretical justification of the result, is required. Some features operate on certain models exclusively
+datasets, and theoretical justification of the result, is required. Some features operate on certain models exclusively
 and for certain problems exclusively, or only for small-scale
 datasets; while some features, such as batch-normalization
 and residual-connections, are applicable to the majority of
@@ -69,7 +69,7 @@ Please refer to the [GETTING_STARTED](https://github.com/mindspore-lab/mindyolo/
 
 You can get the pre-training model trained on ImageNet2012 from [here](https://download.mindspore.cn/model_zoo/r1.2/cspdarknet53_ascend_v120_imagenet2012_official_cv_bs64_top1acc7854_top5acc9428/cspdarknet53_ascend_v120_imagenet2012_official_cv_bs64_top1acc7854_top5acc9428.ckpt).
 
-To convert it to a loadable ckpt file for mindyolo, please put it in the root directory then run it
+To convert it to a loadable ckpt file for mindyolo, please put it in the root directory then run it.
 
 ```shell
 python mindyolo/utils/convert_weight_cspdarknet53.py
@@ -95,7 +95,7 @@ For detailed illustration of all hyper-parameters, please refer to [config.py](h
   - If the following warning occurs, setting the environment variable PYTHONWARNINGS='ignore:semaphore_tracker:UserWarning' will fix it.
 
     ```shell
-    multiprocessing/semaphore_tracker.py: 144 UserWarning: semaphore_tracker: There appear to be 235 leaked semaphores to clean up at shutdown len(cache))
+    multiprocessing/semaphore_tracker.py: 144 UserWarning: semaphore_tracker: There appear to be 235 leaked semaphores to clean up at shutdown len(cache)
     ```
 
 #### - Standalone Training

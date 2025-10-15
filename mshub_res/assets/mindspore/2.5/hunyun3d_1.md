@@ -30,14 +30,13 @@ license: Apache2.0
   <img src="https://github.com/user-attachments/assets/b8b0a386-c9f1-43ae-8648-83f0d3a4cbb6"  height=450>
 </p>
 
-While 3D generative models have greatly improved artists' workflows, the existing diffusion models for 3D generation suffer from slow generation and poor generalization. To address this issue, Hunyuan3D-1.0 a two-stage approach named Hunyuan3D-1.0 including a lite version and a standard version, that both support text- and image-conditioned generation.
 While 3D generative models have greatly improved artists' workflows, the existing diffusion models for 3D generation suffer from slow generation and poor generalization. Hunyuan3D-1.0, a two-stage approach, aims to address this issue. Hunyuan3D-1.0 includes a lite version and a standard version, that both support text- and image-conditioned generation.
 
 In the first stage, Hunyuan3D-1.0 employs a multi-view diffusion model (`mvd-lite`/`mvd-std`) that efficiently generates multi-view RGB. These multi-view images capture rich details of the 3D asset from different viewpoints, relaxing the tasks from single-view to multi-view reconstruction.
 
-In the second stage, a feed-forward reconstruction model (`svrm`) rapidly and faithfully reconstructs the 3D asset given the generated multi-view images. The reconstruction network learns to handle noises and in-consistency introduced by the multi-view diffusion and leverages the available information from the condition image to efficiently recover the 3D structure.
+In the second stage, a feed-forward reconstruction model (`svrm`) rapidly and faithfully reconstructs the 3D asset given the generated multi-view images. The reconstruction network learns to handle noises and inconsistency introduced by the multi-view diffusion and leverages the available information from the condition image to efficiently recover the 3D structure.
 
-The framework also involves the text-to-image model, i.e., [Hunyuan-DiT](https://github.com/chenyingshu/mindone/tree/master/examples/hunyuan_dit), making it a unified framework to support both text- and image-conditioned 3D generation. The standard version has 3x more parameters than the lite and other existing model. Hunyuan3D-1.0 achieves an impressive balance between speed and quality, significantly reducing generation time while maintaining the quality and diversity of the produced assets.
+The framework also involves the text-to-image model, i.e., [Hunyuan-DiT](https://github.com/chenyingshu/mindone/tree/master/examples/hunyuan_dit), making it a unified framework to support both text- and image-conditioned 3D generation. The standard version has 3x more parameters than the lite and other existing models. Hunyuan3D-1.0 achieves an impressive balance between speed and quality, significantly reducing generation time while maintaining the quality and diversity of the produced assets.
 
 ## Updates
 
@@ -132,7 +131,7 @@ We list some more useful configurations for easy usage:
 |   `--t2i_steps`    |   25    |             The number of steps for sampling of text to image             |
 |    `--gen_seed`    |    0    |               The random seed for generating 3d generation                |
 |   `--gen_steps`    |   50    |             The number of steps for sampling of 3d generation             |
-| `--max_faces_numm` |  90000  |                   The limit number of faces of 3d mesh                    |
+| `--max_faces_num` |  90000  |                   The limit number of faces of 3d mesh                    |
 |   `--do_render`    |  False  |       render mesh into a gif in CPU (local display device required)       |
 |    `--use_lite`    |  False  | False to use std model, True to use lite model for multi-view generation. |
 
@@ -140,7 +139,7 @@ We list some more useful configurations for easy usage:
 
 ## Stage 1: Image to 6 Views
 
-Experiments are tested on Ascend Atlas 800T A2 machines with mindSpore 2.3.1 pynative mode.
+Experiments are tested on Ascend Atlas 800T A2 machines with MindSpore 2.3.1 pynative mode.
 
 | model name | precision | cards | batch size | resolution | jit level | flash attn | scheduler                | steps | s/step | img/s | weight                                                                  |
 | ---------- | --------- | ----- | ---------- | ---------- | --------- | ---------- | ------------------------ | ----- | ------ | ----- | ----------------------------------------------------------------------- |

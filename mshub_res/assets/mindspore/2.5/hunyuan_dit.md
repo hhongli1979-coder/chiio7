@@ -63,7 +63,7 @@ Currently, MindONE/Hunyuan-DiT only supports loading checkpoints through `safete
 
 - HunyuanDiT with the following features
     - ✔ mT5 TextEncoder model inference.
-    - ✔ Acceleration methods: flash attention, mixed precision, etc..
+    - ✔ Acceleration methods: flash attention, mixed precision, etc.
     - ✔ Hunyuan-DiT-v1.0, Hunyuan-DiT-v1.1, and Hunyuan-DiT-v1.2 inference.
     - ✔ Hunyuan-DiT-v1.2 training.
     - ✔ ControlNet inference.
@@ -107,11 +107,11 @@ Refer to the commands below to prepare the training data.
 4. Create training data index file using YAML file.
 
    ```shell
-    # Single Resolution Data Preparation
-    idk base -c dataset/yamls/porcelain.yaml -t dataset/porcelain/jsons/porcelain.json
+   # Single Resolution Data Preparation
+   idk base -c dataset/yamls/porcelain.yaml -t dataset/porcelain/jsons/porcelain.json
 
-    # Multi Resolution Data Preparation
-    idk multireso -c dataset/yamls/porcelain_mt.yaml -t dataset/porcelain/jsons/porcelain_mt.json
+   # Multi Resolution Data Preparation
+   idk multireso -c dataset/yamls/porcelain_mt.yaml -t dataset/porcelain/jsons/porcelain_mt.json
    ```
 
 The directory structure for `porcelain` dataset is:

@@ -186,7 +186,7 @@ pip install -r requirements.txt
 conda install ffmpeg
 ```
 
-If case you fail to install `motion-vector-extractor` via pip, please manually install it referring to the [official](https://github.com/LukasBommes/mv-extractor) repo.
+In case you fail to install `motion-vector-extractor` via pip, please manually install it referring to the [official](https://github.com/LukasBommes/mv-extractor) repo.
 
 ## Prepare Pretrained Weights
 
@@ -416,7 +416,7 @@ You can adjust the arguments in `configs/train_base.py` (lower-priority) or `con
 - max_frames: number of frames to generate for each sample. Without memory reduction tricks, it can be set up to 8 for 910, and 16 for Ascend Atlas 800T A2 machines for task-2 finetuning.
 - optim: optimizer name, `adamw` or `momentum`. Recommend `momentum` for Ascend 910 to avoid OOM and `adamw` for Ascend Atlas 800T A2 machines for better loss convergence.
 - use_recompute: by enabling it, you can reduce memory usage with a small increase in time cost. For example, on Ascend 910, the max number of trainable frames per batch increases from 8 to 14 after recomputing is enabled.
-- `root_dir`: dataset root dir which should contain a csv annotation file. default is `demo_video`, which contains an example annotation file `demo_video/video_caption.csv` for demo traning.
+- `root_dir`: dataset root dir which should contain a csv annotation file. default is `demo_video`, which contains an example annotation file `demo_video/video_caption.csv` for demo training.
 - `num_parallel_workers`: default is 2. Increasing it can help reduce video processing time cost if CPU cores are enough (i.e. num_workers\*num_cards<num_cpu_cores) and Memory is enough (i.e. approximately, prefetch_size\*max_row_size\*num_workers < mem size)
 
 ## Results

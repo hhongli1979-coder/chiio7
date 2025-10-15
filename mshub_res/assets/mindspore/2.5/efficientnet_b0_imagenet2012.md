@@ -50,7 +50,7 @@ and resolution scaling could be found. EfficientNet could achieve better model p
   <img src="https://user-images.githubusercontent.com/77485245/225044036-d0344404-e86c-483c-971f-863ebe6decc6.jpeg" width=800 />
 </p>
 <p align="center">
-  <em>Figure 1. Architecture of Efficientent [<a href="#references">1</a>] </em>
+  <em>Figure 1. Architecture of EfficientNet [<a href="#references">1</a>] </em>
 </p>
 
 ## Performance

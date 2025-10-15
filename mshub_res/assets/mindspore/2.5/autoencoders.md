@@ -57,7 +57,7 @@ Please download the [lpips_vgg-426bf45c.ckpt](https://download-mindspore.osinfra
 To train a VAE, please run
 
 ```shell
-python train.py --config configs/training/your_train_receipe.yaml
+python train.py --config configs/training/your_train_recipe.yaml
 ```
 
 For example, to train VAE-kl-f8 model on CelebA-HQ dataset, you can run

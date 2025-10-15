@@ -36,9 +36,9 @@ To install mindspore and ascend cann, please refer to [mindspore install](https:
 
 ## Introduction
 
-ReXNets is a new model achieved based on parameterization. It utilizes a new search method for a channel configuration
+ReXNet is a new model achieved based on parameterization. It utilizes a new search method for a channel configuration
 via piece-wise linear functions of block index. The search space contains the conventions, and an effective channel
-configuration that can be parameterized by a linear function of the block index is used. ReXNets outperforms the recent
+configuration that can be parameterized by a linear function of the block index is used. ReXNet outperforms the recent
 lightweight models including NAS-based models and further showed remarkable fine-tuning performances on COCO object
 detection, instance segmentation, and fine-grained classifications.
 
