@@ -110,4 +110,4 @@ python validate.py -c configs/mixnet/mixnet_s_ascend.yaml --data_dir /path/to/im
 
 ## References
 
-[1] Tan M, Le Q V. Mixconv: Mixed depthwise convolutional kernels[J]. arXiv preprint arXiv:1907.09595, 2019.
+[1] Tan M, Le Q V. MixConv: Mixed depthwise convolutional kernels[J]. arXiv preprint arXiv:1907.09595, 2019.

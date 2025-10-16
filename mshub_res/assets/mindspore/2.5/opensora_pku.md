@@ -30,9 +30,9 @@ Here we provide an efficient MindSpore version of [Open-Sora-Plan](https://githu
 
 | Official News from OpenSora-PKU                                                                                                                                                                                                                                                                                                                                   | MindSpore Support                                                                                                         |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| **[2024.10.16]** 🎉 PKU released version 1.3.0, featuring: **WFVAE**, **pompt refiner**, **data filtering strategy**, **sparse attention**, and **bucket training strategy**. They also support 93x480p within **24G VRAM**. More details can be found at their latest [report](https://github.com/PKU-YuanGroup/Open-Sora-Plan/blob/main/docs/Report-v1.3.0.md). | ✔ V.1.3.0 WFVAE and OpenSoraT2V: inference, multi-stage & multi-devices training                                         |
+| **[2024.10.16]** 🎉 PKU released version 1.3.0, featuring: **WFVAE**, **prompt refiner**, **data filtering strategy**, **sparse attention**, and **bucket training strategy**. They also support 93x480p within **24G VRAM**. More details can be found at their latest [report](https://github.com/PKU-YuanGroup/Open-Sora-Plan/blob/main/docs/Report-v1.3.0.md). | ✔ V.1.3.0 WFVAE and OpenSoraT2V: inference, multi-stage & multi-devices training                                         |
 | **[2024.07.24]** 🔥🔥🔥 PKU launched Open-Sora Plan v1.2.0, utilizing a 3D full attention architecture instead of 2+1D. See their latest [report](https://github.com/PKU-YuanGroup/Open-Sora-Plan/blob/main/docs/Report-v1.2.0.md).                                                                                                                               | ✔ V.1.2.0 CausalVAE inference & OpenSoraT2V multi-stage training                                                         |
-| **[2024.05.27]** 🚀🚀🚀 PKU launched Open-Sora Plan v1.1.0, which significantly improves video quality and length, and is fully open source! Please check out their latest [report](https://github.com/PKU-YuanGroup/Open-Sora-Plan/blob/main/docs/Report-v1.1.0.md).                                                                                             | ✔ V.1.1.0 CausalVAE inference and LatteT2V infernece & three-stage training (`65x512x512`, `221x512x512`, `513x512x512`) |
+| **[2024.05.27]** 🚀🚀🚀 PKU launched Open-Sora Plan v1.1.0, which significantly improves video quality and length, and is fully open source! Please check out their latest [report](https://github.com/PKU-YuanGroup/Open-Sora-Plan/blob/main/docs/Report-v1.1.0.md).                                                                                             | ✔ V.1.1.0 CausalVAE inference and LatteT2V inference & three-stage training (`65x512x512`, `221x512x512`, `513x512x512`) |
 | **[2024.04.09]** 🚀 PKU shared the latest exploration on metamorphic time-lapse video generation: [MagicTime](https://github.com/PKU-YuanGroup/MagicTime), and the dataset for train (updating): [Open-Sora-Dataset](https://github.com/PKU-YuanGroup/Open-Sora-Dataset).                                                                                         | N/A                                                                                                                      |
 | **[2024.04.07]** 🔥🔥🔥 PKU released Open-Sora-Plan v1.0.0. See their [report](https://github.com/PKU-YuanGroup/Open-Sora-Plan/blob/main/docs/Report-v1.0.0.md).                                                                                                                                                                                                  | ✔ CausalVAE+LatteT2V+T5 inference and three-stage training (`17×256×256`, `65×256×256`, `65x512x512`)                    |
 | **[2024.03.27]** 🚀🚀🚀 PKU released the report of [VideoCausalVAE](https://github.com/PKU-YuanGroup/Open-Sora-Plan/blob/main/docs/Train_And_Eval_CausalVideoVAE.md), which supports both images and videos.                                                                                                                                                      | ✔ CausalVAE training and inference                                                                                       |
@@ -121,7 +121,7 @@ Videos are saved to `.gif` for display.
     - ✔ Prompt Refiner Inference.
     - ✔ Text-to-video generation up to 93 frames and 640x640 resolution.
     - ✔ Multi-stage training using Zero2 and sequence parallelism.
-    - ✔ Acceleration methods: flash attention, recompute (graident checkpointing), mixed precision,    data parallelism, etc..
+    - ✔ Acceleration methods: flash attention, recompute (gradient checkpointing), mixed precision, data parallelism, etc.
     - ✔ Evaluation metrics : PSNR and SSIM.
 
 ### TODO
@@ -130,7 +130,7 @@ Videos are saved to `.gif` for display.
 - ✖ Scaling model parameters and dataset size **[WIP]**.
 - ✖ Evaluation of various metrics **[WIP]**.
 
-You contributions are welcome.
+Your contributions are welcome.
 
 ## Contents
 
@@ -175,7 +175,7 @@ python tools/model_conversion/convert_wfvae.py --src LanguageBind/Open-Sora-Plan
 python tools/model_conversion/convert_pytorch_ckpt_to_safetensors.py --src google/mt5-xxl/pytorch_model.bin --target google/mt5-xxl/model.safetensors  --config google/mt5-xxl/config.json
 ```
 
-In addition, please merge the multiple .saftensors files under `any93x640x640/` into a merged checkpoint:
+In addition, please merge the multiple .safetensors files under `any93x640x640/` into a merged checkpoint:
 
 ```shell
 python tools/ckpt/merge_safetensors.py -i LanguageBind/Open-Sora-Plan-v1.3.0/any93x640x640/ -o LanguageBind/Open-Sora-Plan-v1.3.0/diffusion_pytorch_model.safetensors  -f LanguageBind/Open-Sora-Plan-v1.3.0/any93x640x640/diffusion_pytorch_model.safetensors.index.json
@@ -246,12 +246,12 @@ The script will run a 8-card inference and save the log files into "parallel_log
 In case of the following error:
 
 ```bash
-RuntimtError: Failed to register the compute graph node: 0. Reason: Repeated registration node: 0
+RuntimeError: Failed to register the compute graph node: 0. Reason: Repeated registration node: 0
 ```
 
 Please edit the `master_port` to a different port number in the range 1024 to 65535, and run the script again.
 
-See more examples of multi-device inference scripts under `scripts/text_condifion/multi-devices`.
+See more examples of multi-device inference scripts under `scripts/text_condition/multi-devices`.
 
 ### Prompt Refiner Inference
 
@@ -324,10 +324,11 @@ $L_{recon}$ represents the reconstruction loss (L1). $L_{adv}$ is the adversaria
 
 In order to train vae with LPIPS loss, please also download [lpips_vgg-426bf45c.ckpt](https://download-mindspore.osinfra.cn/toolkits/mindone/autoencoders/lpips_vgg-426bf45c.ckpt) and put it under `pretrained/`.
 
-**Steps 3: Hyper-parameters Setting**
+**Step 3: Hyper-parameters Setting**
 
 As introduced in the [Open-Sora Plan Arxiv paper](https://arxiv.org/abs/2412.00131), the hyper-parameters of each stage is summarized in the following table:
-| stage | resolution | num of frames | fps | batch size | train steps | discrminator | $\lambda_{lpips}$ |
+
+| stage | resolution | num of frames | fps | batch size | train steps | discriminator | $\lambda_{lpips}$ |
 |:--- |:--- |:--- |:--- |:--- |:--- |:--- |:--- |
 | 1 | 256x256 | 25 | Original fps | 8 | 800K | TRUE | - |
 | 2 | 256x256 | 49 | Original fps / 2 | 8 | 200K | TRUE | - |
@@ -538,13 +539,13 @@ The edits allow to compute the loss on the validation set specified by `merge_da
 
 We also support training with sequence parallelism and zero2 parallelism together. This is enabled by setting `--sp_size`.
 
-See `train_t2v_stage2.sh` under `scripts/text_condition/mult-devices/` for detailed usage.
+See `train_t2v_stage2.sh` under `scripts/text_condition/multi-devices/` for detailed usage.
 
 #### Performance
 
 We evaluated the training performance on Ascend NPUs. All experiments are running in PYNATIVE mode with MindSpore(2.5.0). The results are as follows.
 
-| model name              | cards | stage | batch size (global) |    video size    |     Paramllelism      | recompute | data sink | jit level | step time | train imgs/s |
+| model name              | cards | stage | batch size (global) |    video size    |     Parallelism      | recompute | data sink | jit level | step time | train imgs/s |
 | :---------------------- | :---- | :---: | :-----------------: | :--------------: | :-------------------: | :-------: | :-------: | :-------: | --------: | :----------: |
 | OpenSoraT2V_v1_3-2B/122 | 8     |   1   |         32          |    1x256x256     |         zero2         |   TRUE    |   FALSE   |    O0     |      4.22 |     7.58     |
 | OpenSoraT2V_v1_3-2B/122 | 8     |   2   |          1          | up to 93x640x640 | zero2 + SP(sp_size=8) |   TRUE    |   FALSE   |    O0     |   12.6s\* |     7.38     |

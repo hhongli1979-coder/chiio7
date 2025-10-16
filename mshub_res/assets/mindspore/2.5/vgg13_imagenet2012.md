@@ -43,7 +43,7 @@ To install mindspore and ascend cann, please refer to [mindspore install](https:
 
 Figure 1 shows the model architecture of VGGNet. VGGNet is a key milestone on image classification task. It expands the
 model to 16-19 layers for the first time. The key motivation of this model is
-that it shows usage of 3x3 kernels is efficient and by adding 3x3 kernels, it could have the same effect as 5x5 or 7x7
+that it shows the usage of 3x3 kernels is efficient and by adding 3x3 kernels, it could have the same effect as 5x5 or 7x7
 kernels. VGGNet could achieve better model performance compared with previous
 methods such as GoogleLeNet and AlexNet on ImageNet-1K dataset.[[1](#references)]
 

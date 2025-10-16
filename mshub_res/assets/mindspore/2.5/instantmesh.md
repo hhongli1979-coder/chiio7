@@ -113,13 +113,13 @@ pip install -r requirements.txt
 To better accommodate the mindone transformer codebase, we provide an out-of-the-box [checkpoints conversion script](./tools/convert_dinovit_bin2st.py) that works seamlessly with the mindspore version of transformers.
 
 ```bash
-python convert_dinovit_bin2st.py facebook/dino-vitb16  # this will dowanload dino-vitb16 and convert it to .safetensor from the .bin under the same path, i.e., YOUR_HF_PATH
-huggingface-cli download zxhezexin/openlrm-base-obj-1.0  # do this if your proxy setup does not support hf download automatically, convert srcript takes care of dino already
+python convert_dinovit_bin2st.py facebook/dino-vitb16  # this will download dino-vitb16 and convert it to .safetensor from the .bin under the same path, i.e., YOUR_HF_PATH
+huggingface-cli download zxhezexin/openlrm-base-obj-1.0  # do this if your proxy setup does not support hf download automatically, convert script takes care of dino already
 ```
 
 ### Update in 2025
 
-Hurray! Now `mindone.transformers` supported pretrained ckpt loading for `xx_model.bin`. You can now bypass the conversion above.
+Hurray! Now `mindone.transformers` supports pretrained ckpt loading for `xx_model.bin`. You can now bypass the conversion above.
 
 The image features are extracted with dino-vit, which depends on HuggingFace's transformer package. We reuse [the MindSpore's implementation](https://github.com/mindspore-lab/mindone/blob/master/mindone/transformers/modeling_utils.py#L499) and the only challenge remains to be that `.bin` checkpoint of [dino-vit](https://huggingface.co/facebook/dino-vitb16/tree/main) is not supported by MindSpore off-the-shelf. The checkpoint script above serves easy conversion purposes and ensures that dino-vit is still based on `MSPreTrainedModel` safe and sound.
 
@@ -157,7 +157,7 @@ Following the original paper, we used Blender to render multiview frames for a 3
 
 ### Data Usage for Training
 
-Following the paper, during training, 3 images are processed with the ViT Image Processor and serving as the model input. Together with another 2 images (in total 5), they are randomly zoomed in and cropped into a fixed size as the ground truth. This can be regarded as a data augmentation during training. The camera parameters for each random transform will be used as the input to the model to infer images and alphas for each view's supervision.
+Following the paper, during training, 3 images are processed with the ViT Image Processor and serve as the model input. Together with another 2 images (in total 5), they are randomly zoomed in and cropped into a fixed size as the ground truth. This can be regarded as a data augmentation during training. The camera parameters for each random transform will be used as the input to the model to infer images and alphas for each view's supervision.
 
 ### Visualization
 
@@ -179,7 +179,7 @@ Notice that there is no diffusion model in InstantMesh, therefore the reported t
 
 | model name  | stage | precision | batch size | cards | image size | recompute | steps/s | frames/s | step time (s) |
 | :---------: | :---: | :-------: | :--------: | :---: | :--------: | :-------: | :-----: | :------: | :-----------: |
-| InstantMesh |   1   |   fp32    |     1      |   1   |  192X192   |    ON     |  0.12   |   0.60   |     8.43      |
+| InstantMesh |   1   |   fp32    |     1      |   1   |  192x192   |    ON     |  0.12   |   0.60   |     8.43      |
 
 ### Inference
 

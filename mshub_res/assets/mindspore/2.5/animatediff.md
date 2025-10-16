@@ -26,7 +26,7 @@ This repository is the MindSpore implementation of [AnimateDiff](https://arxiv.o
 
 ## Features
 
-- ✔ Text-to-video generation with AnimdateDiff v2, supporting 16 frames @512x512 resolution on Ascend Atlas 800T A2 machines
+- ✔ Text-to-video generation with AnimateDiff v2, supporting 16 frames @512x512 resolution on Ascend Atlas 800T A2 machines
 - ✔ MotionLoRA inference
 - ✔ Motion Module Training
 - ✔ Motion LoRA Training
@@ -75,7 +75,7 @@ For EulerOS, instructions on ffmpeg and decord installation are as follows.
 
 ## Prepare Model Weights
 
-Please download the following weights from to [huggingface](https://huggingface.co/guoyww/animatediff/tree/main/).
+Please download the following weights from [huggingface](https://huggingface.co/guoyww/animatediff/tree/main/).
 
 The full tree of expected checkpoints is shown below:
 
@@ -223,7 +223,7 @@ python text_to_video.py --config configs/prompts/v2/base_video.yaml \
     --prompt  {text prompt}  \
 ```
 
-You can also create a new config yaml to specify the prompts to test and the motion module path based on `configs/prompt/v2/base_video.yaml`.
+You can also create a new config yaml to specify the prompts to test and the motion module path based on `configs/prompts/v2/base_video.yaml`.
 
 Here are some generation results after MM training on 512x512 resolution and 16-frame data.
 
@@ -256,7 +256,7 @@ python text_to_video.py --config configs/prompts/v2/base_video.yaml \
     --prompt  {text prompt}  \
 ```
 
-Here are some generation results after lora fine-tuning on 512x512 resolution and 16-frame data.
+Here are some generation results after LoRA fine-tuning on 512x512 resolution and 16-frame data.
 
 <table class="center">
     <tr style="line-height: 0">

@@ -36,8 +36,8 @@ text detection purposes as they can more accurately describe scene text of vario
 The drawback of current segmentation-based SOTA methods is the post-processing of binarization (conversion of
 probability maps into text bounding boxes) which often requires a manually set threshold (reduces prediction accuracy)
 and complex algorithms for grouping pixels (resulting in a considerable time cost during inference).
-To eliminate the problem described above, DBNet integrates an adaptive threshold called Differentiable Binarization(DB)
-into the architecture. DB simplifies post-processing and enhances the performance of text detection.Moreover, it can be
+To eliminate the problem described above, DBNet integrates an adaptive threshold called Differentiable Binarization (DB)
+into the architecture. DB simplifies post-processing and enhances the performance of text detection. Moreover, it can be
 removed in the inference stage without sacrificing performance.[[1](#references)]
 
 <p align="center"><img alt="Figure 1. Overall DBNet architecture" src="https://user-images.githubusercontent.com/16683750/225589619-d50c506c-e903-4f59-a316-8b62586c73a9.png" width="800"/></p>
@@ -118,7 +118,7 @@ The prepared dataset file structure should be:
 
 #### MSRA-TD500 dataset
 
-Please download MSRA-TD500 dataset，and convert the labels to the desired format referring to [dataset_converters](../../../tools/dataset_converters/README.md).
+Please download MSRA-TD500 dataset, and convert the labels to the desired format referring to [dataset_converters](../../../tools/dataset_converters/README.md).
 
 The prepared dataset file structure should be:
 
@@ -142,7 +142,7 @@ MSRA-TD500
 
 #### SCUT-CTW1500 dataset
 
-Please download SCUT-CTW1500 dataset，and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
+Please download SCUT-CTW1500 dataset, and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
 
 The prepared dataset file structure should be:
 
@@ -162,7 +162,7 @@ ctw1500
 
 #### Total-Text dataset
 
-Please download [Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) dataset，and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
+Please download [Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) dataset, and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
 
 The prepared dataset file structure should be:
 
@@ -207,7 +207,7 @@ MLT_2017
 
 #### SynthText dataset
 
-Please download [SynthText](https://academictorrents.com/details/2dba9518166cbd141534cbf381aa3e99a087e83c) dataset and process it as described in [dataset_converters](../../../tools/dataset_converters/README.md)
+Please download [SynthText](https://academictorrents.com/details/2dba9518166cbd141534cbf381aa3e99a087e83c) dataset and process it as described in [dataset_converters](../../../tools/dataset_converters/README.md).
 
 ```text
 .
@@ -229,7 +229,7 @@ Please download [SynthText](https://academictorrents.com/details/2dba9518166cbd1
 
 ```
 
-> :warning: Additionally, It is strongly recommended to pre-process the `SynthText` dataset before using it as it contains some faulty data:
+> :warning: Additionally, it is strongly recommended to pre-process the `SynthText` dataset before using it as it contains some faulty data:
 >
 > ```shell
 > python tools/dataset_converters/convert.py --dataset_name=synthtext --task=det --label_dir=/path-to-data-dir/SynthText/gt.mat --output_path=/path-to-data-dir/SynthText/gt_processed.mat

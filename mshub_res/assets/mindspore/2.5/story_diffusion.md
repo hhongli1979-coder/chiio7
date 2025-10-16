@@ -22,7 +22,7 @@ license: Apache2.0
 
 # StoryDiffusion: Consistent Self-Attention for Long-Range Image and Video Generation
 
-This is an efficient MindSpore implementation of [StoryDiffusion](https://github.com/HVision-NKU/StoryDiffusion/tree/main)
+This is an efficient MindSpore implementation of [StoryDiffusion](https://github.com/HVision-NKU/StoryDiffusion/tree/main).
 
 ## Introduction
 
@@ -71,8 +71,8 @@ python run.py --general_prompt "a man with a black suit" --sd_model_name "RealVi
 This will generate some images under the folder named "outputs". These images are conditioned on a set of text prompts, like:
 
 ```text
-a man with a black suit wake up in the bed,
-a man with a black suit have breakfast,
+a man with a black suit wakes up in the bed,
+a man with a black suit has breakfast,
 ...
 ```
 
@@ -86,7 +86,7 @@ Example images are shown below:
   <img src="https://github.com/wtomin/mindone-assets/blob/main/story_diffusion/1-Comic%20book-RealVision_update.png?raw=true" width=550 />
 </p>
 
-Now this inference script support the following SD-XL models:
+Now this inference script supports the following SD-XL models:
 
 ```python
 models_dict = {

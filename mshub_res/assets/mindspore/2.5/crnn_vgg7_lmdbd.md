@@ -63,7 +63,7 @@ Please refer to the [installation instruction](https://github.com/mindspore-lab/
 
 #### Dataset Download
 
-Please download lmdb dataset for traininig and evaluation from [here](https://www.dropbox.com/sh/i39abvnefllx2si/AAAbAYRvxzRp3cIE5HzqUw3ra?dl=0) (ref: [deep-text-recognition-benchmark](https://github.com/clovaai/deep-text-recognition-benchmark#download-lmdb-dataset-for-traininig-and-evaluation-from-here)). There're several zip files:
+Please download lmdb dataset for training and evaluation from [here](https://www.dropbox.com/sh/i39abvnefllx2si/AAAbAYRvxzRp3cIE5HzqUw3ra?dl=0) (ref: [deep-text-recognition-benchmark](https://github.com/clovaai/deep-text-recognition-benchmark#download-lmdb-dataset-for-training-and-evaluation-from-here)). There're several zip files:
 
 - `data_lmdb_release.zip` contains the **entire** datasets including training data, validation data and evaluation data.
 - `training/` contains two datasets: [MJSynth (MJ)](http://www.robots.ox.ac.uk/~vgg/data/text/) and [SynthText (ST)](https://academictorrents.com/details/2dba9518166cbd141534cbf381aa3e99a087e83c)
@@ -111,7 +111,7 @@ data_lmdb_release/
 
 #### Dataset Usage
 
-Here we used the datasets under `training/` folders for **training**, and the union dataset `validation/` for validation. After training, we used the datasets under `evaluation/` to evluation model accuracy.
+Here we used the datasets under `training/` folders for **training**, and the union dataset `validation/` for validation. After training, we used the datasets under `evaluation/` to evaluation model accuracy.
 
 **Training:** (total 14,442,049 samples)
 
@@ -289,7 +289,7 @@ mpirun --allow-run-as-root -n 8 python tools/train.py --config configs/rec/crnn/
 
 - Standalone Training
 
-If you want to train or finetune the model on a smaller dataset without distributed training, please modify the configuration parameter`system.distribute` as False and run:
+If you want to train or finetune the model on a smaller dataset without distributed training, please modify the configuration parameter `system.distribute` as False and run:
 
 ```shell
 # standalone training on a CPU/Ascend device
@@ -316,7 +316,7 @@ python tools/benchmarking/multi_dataset_eval.py --config configs/rec/crnn/crnn_r
 
 ### Default Setting
 
-To transform the groud-truth text into label ids, we have to provide the character dictionary where keys are characters and values ​​are IDs. By default, the dictionary is **"0123456789abcdefghijklmnopqrstuvwxyz"**, which means id=0 will correspond to the character "0". In this case, the dictionary only considers numbers and lowercase English characters, excluding spaces.
+To transform the ground-truth text into label ids, we have to provide the character dictionary where keys are characters and values ​​are IDs. By default, the dictionary is **"0123456789abcdefghijklmnopqrstuvwxyz"**, which means id=0 will correspond to the character "0". In this case, the dictionary only considers numbers and lowercase English characters, excluding spaces.
 
 ### Built-in Dictionaries
 
@@ -344,7 +344,7 @@ Currently, this model supports multilingual recognition and provides pre-trained
 
 We use a public Chinese text benchmark dataset [Benchmarking-Chinese-Text-Recognition](https://github.com/FudanVI/benchmarking-chinese-text-recognition) for CRNN training and evaluation.
 
-For detailed instruction of data preparation and yaml configuration, please refer to [ch_dataeset](../../../docs/en/datasets/chinese_text_recognition.md).
+For detailed instruction of data preparation and yaml configuration, please refer to [ch_dataset](../../../docs/en/datasets/chinese_text_recognition.md).
 
 ## Performance
 

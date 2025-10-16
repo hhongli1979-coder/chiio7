@@ -41,7 +41,7 @@ the
 construction of Convolutional Neural Networks (CNNs) [[2](#references)] in the last century, and it continues to inspire
 modern CNN
 structure construction. For instance, it is well-known that in the visual cortex, the RF sizes of neurons in the
-same area (e.g.,V1 region) are different, which enables the neurons to collect multi-scale spatial information in the
+same area (e.g., V1 region) are different, which enables the neurons to collect multi-scale spatial information in the
 same processing stage. This mechanism has been widely adopted in recent Convolutional Neural Networks (CNNs).
 A typical example is InceptionNets [[3](#references), [4](#references), [5](#references), [6](#references)], in which a
 simple concatenation is designed to aggregate
@@ -127,10 +127,10 @@ python validate.py -c configs/sknet/skresnext50_32x4d_ascend.yaml --data_dir /pa
 visual
 cortex. The Journal of Physiology, 1962.
 
-[2] Y . LeCun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, and L. D. Jackel. Backpropagation
+[2] Y. LeCun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, and L. D. Jackel. Backpropagation
 applied to handwritten zip code recognition. Neural Computation, 1989.
 
-[3] C. Szegedy, V . V anhoucke, S. Ioffe, J. Shlens, and Z. Wojna. Rethinking the inception architecture for computer
+[3] C. Szegedy, V. V anhoucke, S. Ioffe, J. Shlens, and Z. Wojna. Rethinking the inception architecture for computer
 vision. In
 CVPR, 2016.
 
@@ -138,9 +138,9 @@ CVPR, 2016.
 shift.
 arXiv preprint arXiv:1502.03167, 2015.
 
-[5] C. Szegedy, V . V anhoucke, S. Ioffe, J. Shlens, and Z. Wojna. Rethinking the inception architecture for computer
+[5] C. Szegedy, V. V anhoucke, S. Ioffe, J. Shlens, and Z. Wojna. Rethinking the inception architecture for computer
 vision. In
 CVPR, 2016.
 
-[6] C. Szegedy, S. Ioffe, V . V anhoucke, and A. A. Alemi. Inception-v4, inception-resnet and the impact of residual
+[6] C. Szegedy, S. Ioffe, V. V anhoucke, and A. A. Alemi. Inception-v4, inception-resnet and the impact of residual
 connections on learning. In AAAI, 2017.

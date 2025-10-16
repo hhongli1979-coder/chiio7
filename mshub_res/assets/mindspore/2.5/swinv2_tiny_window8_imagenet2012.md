@@ -38,7 +38,7 @@ To install mindspore and ascend cann, please refer to [mindspore install](https:
 
 This paper aims to explore large-scale models in computer vision. The authors tackle three major issues in training and
 application of large vision models, including training instability, resolution gaps between pre-training and
-fine-tuning, and hunger on labelled data. Three main techniques are proposed: 1) a residual-post-norm method combined
+fine-tuning, and hunger for labelled data. Three main techniques are proposed: 1) a residual-post-norm method combined
 with cosine attention to improve training stability; 2) A log-spaced continuous position bias method to effectively
 transfer models pre-trained using low-resolution images to downstream tasks with high-resolution inputs; 3) A
 self-supervised pre-training method, SimMIM, to reduce the needs of vast labeled images. This model set new performance

@@ -52,8 +52,8 @@ Text to Image Generation:
 
 | input                                                                                  | generated image                                                                                            |
 | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| prompt: `"a portrait of young girl"`<br> image cnofig: {ratio:1:1, image_area:720x720} | <img src="https://github.com/user-attachments/assets/3e79b937-2d6d-4098-bb37-977d6c592854" height="384px"> |
-| prompt: `"a shiba inu"`<br> image cnofig: {ratio:16:9, image_area:720x720}             | <img src="https://github.com/user-attachments/assets/d7b3c287-42d2-40ea-93ec-e46b02289850" height="384px"> |
+| prompt: `"a portrait of young girl"`<br> image config: {ratio:1:1, image_area:720x720} | <img src="https://github.com/user-attachments/assets/3e79b937-2d6d-4098-bb37-977d6c592854" height="384px"> |
+| prompt: `"a shiba inu"`<br> image config: {ratio:16:9, image_area:720x720}             | <img src="https://github.com/user-attachments/assets/d7b3c287-42d2-40ea-93ec-e46b02289850" height="384px"> |
 
 Image VQA:
 
@@ -99,7 +99,7 @@ pip install -r requirements.txt
 
 #### Weight conversion
 
-For model **Emu3-VisionTokenizer**, there are some incompatible network layer variable names that cannot be automatically converted, we need to convert some weight names in advanced before loading the pre-trained weights:
+For model **Emu3-VisionTokenizer**, there are some incompatible network layer variable names that cannot be automatically converted, we need to convert some weight names in advance before loading the pre-trained weights:
 
 ```shell
 python python convert_weights.py --safetensor_path ORIGINAL_MODEL.safetensors --target_safetensor_path model.safetensors
@@ -193,7 +193,7 @@ logits_processor = LogitsProcessorList([
         unconditional_ids=neg_inputs.input_ids.to("cuda:0"),
     ),
     PrefixConstrainedLogitsProcessor(
-        constrained_fn ,
+        constrained_fn,
         num_beams=1,
     ),
 ])
@@ -293,7 +293,7 @@ for ans in answers:
 
 </details>
 
-### Run Emu3-VisionTokenzier for vision encoding and decoding
+### Run Emu3-VisionTokenizer for vision encoding and decoding
 
 An inference script is provided in `scripts/infer_img_rec.sh`.<br>
 An example to reconstruct image/video is as follows:

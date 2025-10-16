@@ -41,7 +41,7 @@ single residual block. The Res2Net represents multi-scale features at a granular
 receptive fields for each network layer. Res2Net block can be plugged into the state-of-the-art backbone CNN models,
 e.g., ResNet, ResNeXt, and DLA. Ablation studies and experimental results on representative computer vision tasks, i.e.,
 object detection, class activation mapping, and salient object detection, verify the superiority of the Res2Net over the
-state-of-the-art baseline methods such as ResNet-50, DLA-60 and etc.
+state-of-the-art baseline methods such as ResNet-50, DLA-60.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/121591093/210049799-ee3971d5-fad9-41d2-a8cd-ef64aa9d4724.png" width=800 />

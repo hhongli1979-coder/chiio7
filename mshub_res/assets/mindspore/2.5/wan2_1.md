@@ -227,7 +227,7 @@ Extending the prompts can effectively enrich the details in the generated videos
     - For text-to-video tasks, you can use models like `Qwen/Qwen2.5-14B-Instruct`, `Qwen/Qwen2.5-7B-Instruct` and `Qwen/Qwen2.5-3B-Instruct`.
     - For image-to-video tasks, you can use models like `Qwen/Qwen2.5-VL-7B-Instruct` and `Qwen/Qwen2.5-VL-3B-Instruct`.
     - Larger models generally provide better extension results but require more NPU memory.
-    - You can modify the model used for extension with the parameter `--prompt_extend_model` , allowing you to specify either a local model path or a Hugging Face model. For example:
+    - You can modify the model used for extension with the parameter `--prompt_extend_model`, allowing you to specify either a local model path or a Hugging Face model. For example:
 
 ```sh
 msrun --worker_num=2 --local_worker_num=2 generate.py \

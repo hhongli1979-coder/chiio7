@@ -35,7 +35,7 @@ Open-Sora is still at an early stage and under active development.
 | **[2025.03.12]** 🔥 We released **Open-Sora 2.0** (11B). 🎬 11B model achieves [on-par performance](#evaluation) with 11B HunyuanVideo & 30B Step-Video on 📐VBench & 📊Human Preference. 🛠️ Fully open-source: checkpoints and training codes for training with only **$200K**. [[report]](https://arxiv.org/abs/2503.09642)                                                 | Inference                                                                                      |
 | **[2024.06.17]** 🔥 HPC-AI released **Open-Sora 1.2**, which includes **3D-VAE**, **rectified flow**, and **score condition**. The video quality is greatly improved. [[checkpoints]](#model-weights) [[report]](https://github.com/hpcaitech/Open-Sora/blob/main/docs/report_03.md)                                                                                          | Text-to-Video                                                                                  |
 | **[2024.04.25]** 🤗 HPC-AI Tech released the [Gradio demo for Open-Sora](https://huggingface.co/spaces/hpcai-tech/open-sora) on Hugging Face Spaces.                                                                                                                                                                                                                          | N/A                                                                                           |
-| **[2024.04.25]** 🔥 HPC-AI Tech released **Open-Sora 1.1**, which supports **2s~15s, 144p to 720p, any aspect ratio** text-to-image, **text-to-video, image-to-video, video-to-video, infinite time** generation. In addition, a full video processing pipeline is released. [[checkpoints]]() [[report]](https://github.com/hpcaitech/Open-Sora/blob/main/docs/report_02.md) | Image/Video-to-Video; Infinite time generation; Variable resolutions, aspect ratios, durations |
+| **[2024.04.25]** 🔥 HPC-AI Tech released **Open-Sora 1.1**, which supports **2s~15s, 144p to 720p, any aspect ratio** text-to-image, **text-to-video, image-to-video, video-to-video, infinite time** generation. In addition, a full video processing pipeline is released. [[checkpoints]](#model-weights) [[report]](https://github.com/hpcaitech/Open-Sora/blob/main/docs/report_02.md) | Image/Video-to-Video; Infinite time generation; Variable resolutions, aspect ratios, durations |
 | **[2024.03.18]** HPC-AI Tech released **Open-Sora 1.0**, a fully open-source project for video generation.                                                                                                                                                                                                                                                                    | ✔ VAE + STDiT training and inference                                                          |
 | **[2024.03.04]** HPC-AI Tech Open-Sora provides training with 46% cost reduction                                                                                                                                                                                                                                                                                              | ✔ Parallel training on Ascend devices                                                         |
 
@@ -156,7 +156,7 @@ The following videos are generated based on MindSpore and Ascend Atlas 800T A2 m
 
 | Caption                                                                                                           | Output                                                                                                                                       |
 | ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Bright scene, aerial view,ancient city, fantasy, gorgeous light, mirror reflection, high detail, wide angle lens. | <img width="400" src="https://github.com/mindspore-lab/mindone/assets/16683750/a3ad7ada-6a2e-4071-9503-c4851547973e"/>                       |
+| Bright scene, aerial view, ancient city, fantasy, gorgeous light, mirror reflection, high detail, wide angle lens. | <img width="400" src="https://github.com/mindspore-lab/mindone/assets/16683750/a3ad7ada-6a2e-4071-9503-c4851547973e"/>                       |
 | A small cactus with a happy face in the Sahara desert.                                                            | <p align="center"><img width="250" src="https://github.com/mindspore-lab/mindone/assets/16683750/46a1e8b1-abb5-46b7-9fb5-813c35e1b29e"/></p> |
 
 </details>
@@ -344,7 +344,7 @@ Please prepare the model checkpoints of T5, VAE, and STDiT and put them under `m
 - **VAE**: The model weights are automatically downloaded from Hugging Face during execution.
   Local `.safetensors` weights can also be used.
   Alternatively, you can use the following command to convert the model weights to the MindSpore format.
-  First, download the `.safetensor` checkpoint from [here](https://huggingface.co/stabilityai/sd-vae-ft-ema/tree/main).
+  First, download the `.safetensors` checkpoint from [here](https://huggingface.co/stabilityai/sd-vae-ft-ema/tree/main).
   Then execute the following command:
 
       ```shell
@@ -465,7 +465,7 @@ All experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.3.1
 | :---------: | :---: | :--------: | :----------: | :-------: | :-------: | :-------: | :--: | :-----------: | :----: | :-----: | :-----------------------------------------------------: |
 | STDiT2-XL/2 |   1   |     1      |  16x640x360  |    O0     |   bf16    |   DDPM    | 100  |   1~2 mins    |  1.56  | 156.00  | [yaml](configs/opensora-v1-1/inference/sample_t2v.yaml) |
 | STDiT3-XL/2 |   1   |     1      | 51x720x1280  |    O0     |   bf16    |   RFlow   |  30  |   1~2 mins    |  5.88  | 176.40  | [yaml](configs/opensora-v1-2/inference/sample_t2v.yaml) |
-| STDiT3-XL/2 |   1   |     1      | 102x720x1280 |    O0     |   bf16    |   RFlow   |  30  |    1~2 min    | 13.71  | 411.30  | [yaml](configs/opensora-v1-2/inference/sample_t2v.yaml) |
+| STDiT3-XL/2 |   1   |     1      | 102x720x1280 |    O0     |   bf16    |   RFlow   |  30  |    1~2 mins    | 13.71  | 411.30  | [yaml](configs/opensora-v1-2/inference/sample_t2v.yaml) |
 
 </details>
 
@@ -649,7 +649,7 @@ Once you prepare the data in a csv file, you may run the following commands to l
 # standalone training for stage 2
 export MS_DEV_ENABLE_KERNEL_PACKET=on
 
-python scripts/train.py --config configs/opensora-v1-2 /train/train_stage2.yaml \
+python scripts/train.py --config configs/opensora-v1-2/train/train_stage2.yaml \
     --csv_path /path/to/video_caption.csv \
     --video_folder /path/to/video_folder \
     --text_embed_folder /path/to/text_embed_folder \
@@ -733,7 +733,7 @@ Knowing that the optimal bucket config can varies from device to device, we have
 
 More details on the bucket configuration can be found in [Multi-resolution Training with Buckets](./docs/quick_start.md#4-multi-resolution-training-with-buckets-opensora-v11-and-above).
 
-The instruction for launching the dynamic training task is smilar to the previous section. An example running script is `scripts/run/run_train_os1.2_stage2.sh`.
+The instruction for launching the dynamic training task is similar to the previous section. An example running script is `scripts/run/run_train_os1.2_stage2.sh`.
 
 ### Open-Sora 1.1
 
@@ -980,7 +980,7 @@ A 3D-VAE pipeline consisting of a spatial VAE followed by a temporal VAE is trai
   python tools/convert_vae1.2.py --src /path/to/pixart_sigma_sdxlvae_T5_diffusers/vae/diffusion_pytorch_model.safetensors --target models/sdxl_vae.ckpt --from_vae2d
   ```
 
-- Downalod pretrained VAE-3D checkpoint from [hpcai-tech/OpenSora-VAE-v1.2](https://huggingface.co/hpcai-tech/OpenSora-VAE-v1.2/tree/main) if you aim to train VAEA-3D from the VAE-3D model pre-trained with 3 stages.
+- Download pretrained VAE-3D checkpoint from [hpcai-tech/OpenSora-VAE-v1.2](https://huggingface.co/hpcai-tech/OpenSora-VAE-v1.2/tree/main) if you aim to train VAEA-3D from the VAE-3D model pre-trained with 3 stages.
 
   Convert to ms checkpoint:
 
@@ -1027,7 +1027,7 @@ To evaluate the VAE performance, you need to run VAE inference first to generate
 
 ```bash
 # video generation and evaluation
-python scripts/inference_vae.py --ckpt_path /path/to/you_vae_ckpt --image_size 256 --num_frames=17 --csv_path datasets/ucf101_test.csv --video_folder datasets/UCF-101
+python scripts/inference_vae.py --ckpt_path /path/to/your_vae_ckpt --image_size 256 --num_frames=17 --csv_path datasets/ucf101_test.csv --video_folder datasets/UCF-101
 ```
 
 You can change the `csv_path` and `video_folder` to evaluate on your own data.
@@ -1040,7 +1040,7 @@ All experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.3.1
 | :--------: | :---: | :--------: | :--------: | :-------: | :-------: | :-----------: | :----: | :---: | :--: | :-----------------------------------: |
 |   VAE-3D   |   8   |     1      | 17x256x256 |   bf16    |    O1     |    5 mins     |  1.09  | 29.02 | 0.87 | [yaml](configs/vae/train/stage3.yaml) |
 
-Note that we train with mixed video ang image strategy i.e. `--mixed_strategy=mixed_video_image` for stage 3 instead of random number of frames (`mixed_video_random`). Random frame training will be supported in the future.
+Note that we train with mixed video and image strategy i.e. `--mixed_strategy=mixed_video_image` for stage 3 instead of random number of frames (`mixed_video_random`). Random frame training will be supported in the future.
 
 ## Long sequence training and inference (sequence parallel)
 
@@ -1049,6 +1049,7 @@ Note that we train with mixed video ang image strategy i.e. `--mixed_strategy=mi
 We support training with the OpenSora v1.2 model using SP (Sequence Parallel) and [DSP](https://arxiv.org/abs/2403.10266) (Dynamic Sequence Parallel), handling up to 408 frames (~16 seconds) on 4 NPU\* cards. Additionally, we have optimized the training speed by implementing micro-batch parallelism in the VAE’s spatial and temporal domains, achieving approximately a 20% speed boost. We evaluate the training performance using the MixKit dataset, which includes high-resolution videos (1080P, duration 12s to 100s). The training performance results are reported below.
 
 All experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.4.0 graph mode.
+
 | model name | cards | batch size | resolution | sink | precision | jit level | graph compile | s/step | recipe |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |:--: | :--: | :--: |
 | STDiT3-XL/2 | 4 | 1 | 408x720x1280| OFF | bf16 | O1 | 12 mins | 48.30 | [script](scripts/run/run_train_os1.2_stage2_sp.sh)
@@ -1081,7 +1082,7 @@ We provide support for training Open-Sora 1.1 using the FiT-Like pipeline as an 
 To begin, we need to prepare the VAE (Variational Autoencoder) latents from multi-resolution videos. For instance, if you intend to train at a resolution of up to 512x512 pixels, please run
 
 ```bash
-python script/infer_vae.py \
+python scripts/infer_vae.py \
     --csv_path /path/to/video_caption.csv  \
     --video_folder /path/to/video_folder  \
     --output_path /path/to/video_embed_folder  \

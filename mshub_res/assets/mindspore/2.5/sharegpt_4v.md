@@ -60,7 +60,7 @@ pip install .
 
     - language model - llama
 
-    - mlp that concats multi modal features - share4v model
+    - mlp that concatenates multi-modal features - share4v model
 
     - vision transformer - vit
 
@@ -72,13 +72,13 @@ pip install .
 
     b. download the torch weights through this [link](https://huggingface.co/Lin-Chen/ShareGPT4V-7B) and use the convert script under `share4v/tools/` folder.
 
-    run following command to convert share4v model weight (including language model and share4v model)
+    Run following command to convert share4v model weight (including language model and share4v model)
 
     ```shell
     python convert_weights.py --source /path/to/pt_share4v_model_folder --target /path/to/ms_share4v_model_folder
     ```
 
-    run following command to convert vit weight
+    Run following command to convert vit weight
 
     ```shell
     python convert_weights.py --source /path/to/pt_vit_folder/ --target /path/to/ms_share4v_model_folder/vit-large336-l12.ckpt
@@ -110,7 +110,7 @@ pip install .
     bash run.sh
     ```
 
-    b. directly run by following command(under the folder `../examples/sharegpt_4v`):
+    b. directly run by following command (under the folder `../examples/sharegpt_4v`):
 
     ```shell
     python share4v/eval/run_share4v.py --model-path "/path/to/model/folder" --image-file "/path/to/image/file"

@@ -41,7 +41,7 @@ accuracy on ImageNet with 50x fewer parameters. SqueezeNet can offer at least th
 less communication across servers during distributed training. (2) Smaller CNNs require less bandwidth to export a new
 model from the cloud to an autonomous car. (3) Smaller CNNs are more feasible to deploy on FPGAs and other hardware with
 limited memory. Additionally, with model compression techniques, SqueezeNet is able to be compressed to less than
-0.5MB (510× smaller than AlexNet). Blow is macroarchitectural view of SqueezeNet architecture. Left: SqueezeNet ;
+0.5MB (510× smaller than AlexNet). Below is macroarchitectural view of SqueezeNet architecture. Left: SqueezeNet;
 Middle: SqueezeNet with simple bypass; Right: SqueezeNet with complex bypass.
 
 <p align="center">
@@ -120,5 +120,5 @@ python validate.py -c configs/squeezenet/squeezenet_1.0_ascend.yaml --data_dir /
 
 <!--- Guideline: Citation format GB/T 7714 is suggested. -->
 
-[1] Iandola F N, Han S, Moskewicz M W, et al. SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and< 0.5 MB
+[1] Iandola F N, Han S, Moskewicz M W, et al. SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and < 0.5 MB
 model size[J]. arXiv preprint arXiv:1602.07360, 2016.

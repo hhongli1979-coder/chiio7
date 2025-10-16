@@ -114,7 +114,7 @@ Experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.5.0 pyn
 
 ## Inference
 
-Here are a inference demo.
+Here are an inference demo.
 
 ```shell
 python inference_demo.py --var_ckpt path/to/var-d16.ckpt

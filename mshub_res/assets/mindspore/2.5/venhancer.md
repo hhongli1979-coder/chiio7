@@ -24,7 +24,7 @@ license: Apache2.0
 
 This repository is the MindSpore implementation of [VEnhancer](https://arxiv.org/abs/2407.07667)[<a href="#references">1</a>].
 
-VEnhancer, a generative space-time enhancement framework that improves the existing text-to-video results by adding more details in spatial domain and synthetic detailed motion in temporal domain. Given a generated low-quality video, VEnhancer can increase its spatial and temporal resolution simultaneously with arbitrary up-sampling space and time scales through a unified video diffusion model. Furthermore, VEnhancer effectively removes generated spatial artifacts and temporal flickering of generated videos.
+VEnhancer is a generative space-time enhancement framework that improves the existing text-to-video results by adding more details in spatial domain and synthetic detailed motion in temporal domain. Given a generated low-quality video, VEnhancer can increase its spatial and temporal resolution simultaneously with arbitrary up-sampling space and time scales through a unified video diffusion model. Furthermore, VEnhancer effectively removes generated spatial artifacts and temporal flickering of generated videos.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bfe97a4a-ba0e-482a-80c4-ecccf86362f6" width=900 />
@@ -83,7 +83,7 @@ python convert_weight.py \
     --target ../models/open_clip.ckpt
 ```
 
-**Note** Please covert `CLIP-ViT-H-14-laion2B-s32B-b79K` from pytorch to mindspore, and name it `open_clip.ckpt` and place it as follow,
+**Note** Please convert `CLIP-ViT-H-14-laion2B-s32B-b79K` from pytorch to mindspore, and name it `open_clip.ckpt` and place it as follow,
 
 ```text
 models
@@ -93,7 +93,7 @@ models
 
 ### dataset
 
-You can download prompts and input videos form this [URL](https://github.com/Vchitect/VEnhancer/tree/main/prompts).
+You can download prompts and input videos from this [URL](https://github.com/Vchitect/VEnhancer/tree/main/prompts).
 
 ### Run inference
 
