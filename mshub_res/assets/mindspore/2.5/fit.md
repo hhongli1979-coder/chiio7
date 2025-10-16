@@ -55,7 +55,7 @@ We provide the training script for dataset in the ImageNet format.
 
 ### Data Preparation
 
-You may download the ImageNet-1K data from (https://www.image-net.org/challenges/LSVRC/2012/index.php). After decompressing, the folder structure will look like this
+You may download the ImageNet-1K data from (https://www.image-net.org/challenges/LSVRC/2012/index.php). After decompressing, the folder structure will look like this:
 
 ```text
 ImageNet2012/
@@ -83,7 +83,7 @@ where `PATH_TO_YOUR_DATASET` is the path of your ImageNet dataset, e.g. `ImageNe
 
 ### Start training
 
-You can then start the distributed training using the following command
+You can then start the distributed training using the following command:
 
 ```bash
 msrun --worker_num=4 --local_worker_num=4 train.py \
@@ -104,7 +104,7 @@ python sample.py --imagegrid True --fit_checkpoint PATH_TO_YOUR_CKPT
 
 where `PATH_TO_YOUR_CKPT` is the path of your trained checkpoint.
 
-You can also adjust the image size by adding the flag `--image_height` and `--image_width`. For example, you can run
+You can also adjust the image size by adding the flag `--image_height` and `--image_width`. For example, you can run:
 
 ```bash
 python sample.py --imagegrid True --image_height 320 --image_width 160 --fit_checkpoint PATH_TO_YOUR_CKPT

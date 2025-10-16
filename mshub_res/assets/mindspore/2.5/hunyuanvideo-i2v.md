@@ -119,7 +119,7 @@ python scripts/run_vae.py \
     --num-frames 65 \
 ```
 
-The reconstructed video is saved under `./save_samples/`. To run reconstruction on an input image or a input folder of videos, please refer to `scripts/vae/recon_image.sh` or `scripts/vae/recon_video_folder.sh`.
+The reconstructed video is saved under `./save_samples/`. To run reconstruction on an input image or an input folder of videos, please refer to `scripts/vae/recon_image.sh` or `scripts/vae/recon_video_folder.sh`.
 
 <!-- ### Run Text-to-Video Inference
 
@@ -129,7 +129,7 @@ To run the text-to-video inference on a single prompt, please use the following 
 bash scripts/hyvideo/run_t2v_sample.sh
 ```
 
-If you want change to another prompt, please set `--prompt` to the new prompt. -->
+If you want to change to another prompt, please set `--prompt` to the new prompt. -->
 
 ### Run Image-to-Video Inference
 
@@ -139,7 +139,7 @@ To run the image-to-video inference on a single prompt, please use the following
 bash scripts/hyvideo-i2v/run_sample_image2video_stability.sh # or run_sample_image2video_dynamic.sh
 ```
 
-If you want change to another prompt, please set `--prompt` to the new prompt.
+If you want to change to another prompt, please set `--prompt` to the new prompt.
 
 To run image-to-video inference with LoRA weight, please refer to `scripts/hyvideo-i2v/run_sample_image2video_lora.sh`.
 

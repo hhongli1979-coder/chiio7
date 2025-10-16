@@ -119,7 +119,7 @@ The prepared dataset file structure should be:
 
 #### MSRA-TD500 dataset
 
-Please download MSRA-TD500 dataset，and convert the labels to the desired format referring to [dataset_converters](../../../tools/dataset_converters/README.md).
+Please download MSRA-TD500 dataset, and convert the labels to the desired format referring to [dataset_converters](../../../tools/dataset_converters/README.md).
 
 The prepared dataset file structure should be:
 
@@ -143,7 +143,7 @@ MSRA-TD500
 
 #### SCUT-CTW1500 dataset
 
-Please download [SCUT-CTW1500](https://github.com/Yuliang-Liu/Curve-Text-Detector) dataset，and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
+Please download [SCUT-CTW1500](https://github.com/Yuliang-Liu/Curve-Text-Detector) dataset, and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
 
 The prepared dataset file structure should be:
 
@@ -163,7 +163,7 @@ ctw1500
 
 #### Total-Text dataset
 
-Please download [Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) dataset，and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
+Please download [Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) dataset, and convert the labels to the desired format referring to [dataset_converters](https://github.com/mindspore-lab/mindocr/blob/main/tools/dataset_converters/README.md).
 
 The prepared dataset file structure should be:
 

@@ -136,7 +136,7 @@ a colorful butterfly is shown on a white background
 a green butterfly with red and black wings
 ```
 
-Create a text file, set the extension to `.toml,` and write as follows.
+Create a text file, set the extension to `.toml`, and write as follows.
 
 ```toml
 [general]
@@ -268,7 +268,7 @@ python sdxl_train_network.py \
 > Notes:
 >
 > 1. The lora checkpoint will save as `pokemon_stepxxx.ckpt` decided by `save_every_n_steps`, and `pokemon.ckpt` at the final step at `outputDir`.
-> 2. Sampling during training have not supported yet.
+> 2. Sampling during training has not supported yet.
 > 3. Enable the text encoders training by not passing `network_train_text_encoder_only`, but it's not recommended for sdxl training.
 
 ### Inference
@@ -302,9 +302,9 @@ Experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.5.0 gra
 > Notes: precision here means the arg `mixed_precision` of the training script.
 >
 > 1. `mixed_precision=None` uses `fp32` precision for both parameters and computations.
-> 2. `mixed_precision=fp16` or `mixed_precision=bf16`uses default `amp_level="O2"` for unet, but the training parameters (lora layers) remain `fp32`.
+> 2. `mixed_precision=fp16` or `mixed_precision=bf16` uses default `amp_level="O2"` for unet, but the training parameters (lora layers) remain `fp32`.
 > 3. `mixed_precision` with `full_` set all parameters to `fp16` or `bf16`, including lora layers, and use auto mixed precision when computing unet. Pass `--full_fp16` or `--full_bf16` to the command line to enable the options.
-> 4. Mixed Precision `fp16` or `bf16` does not speed up the training, because amp and cast opereations for lora layers costs extra time.
+> 4. Mixed Precision `fp16` or `bf16` does not speed up the training, because amp and cast operations for lora layers cost extra time.
 
 Here are some generation results of the fp32 training example after training 15k steps.
 

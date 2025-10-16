@@ -37,11 +37,11 @@ To install mindspore and ascend cann, please refer to [mindspore install](https:
 ## Introduction
 
 Transfer of pre-trained representations improves sample efficiency and simplifies hyperparameter tuning when training deep neural networks for vision.
-Big Transfer (BiT) can achieve strong performance on more than 20 data sets by combining some carefully selected components and using simple heuristic
+Big Transfer (BiT) can achieve strong performance on more than 20 datasets by combining some carefully selected components and using simple heuristic
 methods for transmission. The components distilled by BiT for training models that transfer well are: 1) Big datasets: as the size of the dataset increases,
 the optimal performance of the BIT model will also increase. 2) Big architectures: In order to make full use of large datasets, a large enough architecture
 is required. 3) Long pre-training time: Pretraining on a larger dataset requires more training epoch and training time. 4) GroupNorm and Weight Standardisation:
-BiT use GroupNorm combined with Weight Standardisation instead of BatchNorm. Since BatchNorm performs worse when the number of images on each accelerator is
+BiT uses GroupNorm combined with Weight Standardisation instead of BatchNorm. Since BatchNorm performs worse when the number of images on each accelerator is
 too low. 5) With BiT fine-tuning, good performance can be achieved even if there are only a few examples of each type on natural images.[[1, 2](#references)]
 
 ## Performance
@@ -52,7 +52,7 @@ Experiments are tested on Ascend Atlas 800T A2 machines with mindspore 2.5.0 gra
 
 |  model name  | params(M) | cards |  batch size  |  resolution  |  jit level  |  graph compile  |  ms/step  |   img/s   |  acc@top1  |  acc@top5  |                                               recipe                                               |                                                  weight                                                   |
 |:------------:|:---------:|:-----:|:------------:|:------------:|:-----------:|:---------------:|:---------:|:---------:|:----------:|:----------:|:--------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------:|
-| bit_resnet50 |   25.55   |     8 |      32      |   224x224    |     O2      |      171s       |   60.48   |  4232.80  |   76.72    |   93.25    |   [yaml](https://github.com/mindspore-lab/mindcv/blob/main/configs/bit/bit_resnet50_ascend.yaml)   |      [weights](https://download-mindspore.osinfra.cn/toolkits/mindcv/bit/BiT_resnet50_best_v2.ckpt)       |
+| BiT_resnet50 |   25.55   |     8 |      32      |   224x224    |     O2      |      171s       |   60.48   |  4232.80  |   76.72    |   93.25    |   [yaml](https://github.com/mindspore-lab/mindcv/blob/main/configs/bit/bit_resnet50_ascend.yaml)   |      [weights](https://download-mindspore.osinfra.cn/toolkits/mindcv/bit/BiT_resnet50_best_v2.ckpt)       |
 
 ### Notes
 

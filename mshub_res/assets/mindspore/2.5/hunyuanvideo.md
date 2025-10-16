@@ -108,7 +108,7 @@ python scripts/run_vae.py \
     --num-frames 65 \
 ```
 
-The reconstructed video is saved under `./save_samples/`. To run reconstruction on an input image or a input folder of videos, please refer to `scripts/vae/recon_image.sh` or `scripts/vae/recon_video_folder.sh`.
+The reconstructed video is saved under `./save_samples/`. To run reconstruction on an input image or an input folder of videos, please refer to `scripts/vae/recon_image.sh` or `scripts/vae/recon_video_folder.sh`.
 
 ### Run Text-to-Video Inference
 
@@ -118,7 +118,7 @@ To run the text-to-video inference on a single prompt, please use the following 
 bash scripts/hyvideo/run_t2v_sample.sh
 ```
 
-If you want change to another prompt, please set `--prompt` to the new prompt.
+If you want to change to another prompt, please set `--prompt` to the new prompt.
 
 If you want to run T2V inference using sequence parallel (Ulysses SP), please use `scripts/hyvideo/run_t2v_sample_sp.sh`. You can revise the SP size using `--sp-size`, which should be aligned with `ASCEND_RT_VISIBLE_DEVICES`, `--worker_num` and `--local_worker_num`. See more usage information about `msrun` from this [website](https://www.mindspore.cn/docs/en/r2.5.0/model_train/parallel/msrun_launcher.html).
 
@@ -154,7 +154,7 @@ python scripts/run_text_encoder.py \
   --output-path /path/to/text_embed_folder \
 ```
 
-### Extract VAE Lantent Cache
+### Extract VAE Latent Cache
 
 To extract the latent cache for the train and validation dataset, please use the following command respectively:
 
@@ -173,13 +173,13 @@ Please set the `--input-video-dir` and `--latent-cache-dir` to specify the input
 
 ### Distributed Training
 
-To run stage 1 (256px) trainig with HunyuanVideo (13B) on multiple NPUs, we use ZeRO3 and data parallelism with the following script:
+To run stage 1 (256px) training with HunyuanVideo (13B) on multiple NPUs, we use ZeRO3 and data parallelism with the following script:
 
 ```bash
 bash scripts/hyvideo/train_t2v_stage1.sh
 ```
 
-To run stage 2 (512px) trainig with HunyuanVideo (13B) on multiple NPUs using Ulysses SP, please run the following command:
+To run stage 2 (512px) training with HunyuanVideo (13B) on multiple NPUs using Ulysses SP, please run the following command:
 
 ```bash
 bash scripts/hyvideo/train_t2v_stage2.sh
@@ -189,7 +189,7 @@ bash scripts/hyvideo/train_t2v_stage2.sh
 
 For the finetuning experiment with a small dataset, please refer to `scripts/hyvideo/train_t2v_256x256x29_finetune.sh`.
 
-If you want to train with Sequence Parallel (Ulysses SP) and VAE latent cache, please run the [Extract Text Embeddings](#extract-text-embeddings) and [Extract VAE Lantent Cache](#extract-vae-lantent-cache) first.
+If you want to train with Sequence Parallel (Ulysses SP) and VAE latent cache, please run the [Extract Text Embeddings](#extract-text-embeddings) and [Extract VAE Latent Cache](#extract-vae-latent-cache) first.
 
 Then you can refer to `scripts/hyvideo/train_t2v_544x960x129_finetune.sh` or `scripts/hyvideo/train_t2v_720x1280x129_finetune.sh`.
 
@@ -199,7 +199,7 @@ Then you can refer to `scripts/hyvideo/train_t2v_544x960x129_finetune.sh` or `sc
 
 To run video reconstruction on a folder of videos, please refer to `scripts/vae/recon_video_folder.sh`.
 
-To evaluate the PSNR score between the real and the reconsturcted videos, you may use `scripts/eval/script/cal_psnr.sh`.
+To evaluate the PSNR score between the real and the reconstructed videos, you may use `scripts/eval/script/cal_psnr.sh`.
 
 To specify the mindspore checkpoint path, please use `--ms-checkpoint`. See more usage information using `python scripts/run_vae.py --help`.
 
